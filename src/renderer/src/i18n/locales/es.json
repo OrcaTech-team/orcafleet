@@ -7755,7 +7755,7 @@
           "66270286ac": "· Puedes volver a intentarlo de forma segura.",
           "157de228b4": "inspeccionar habilidad",
           "69236de8d6": "Comprobando…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "Enlace de habilidad de Orca",
           "releaseNotes": "Notas de la versión:",
           "targetHeader": "Objetivo de instalación",
@@ -15765,7 +15765,7 @@
           "hashCopyFailed": "No se pudo copiar el hash.",
           "readme": "Leer el README en {{value0}}",
           "installs": "Instalaciones",
-          "webPage": "Ver en orca.dev"
+          "webPage": "Ver en orcafleet.orcatech.online"
         },
         "PluginListEmptyStates": {
           "noFilterMatches": "Ningún plugin coincide con estos filtros",
@@ -35215,7 +35215,7 @@
         "origin": "Del enlace de {{who}}",
         "originAnonymous": "De un enlace compartido",
         "back": "Atrás",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "review": {
         "reviewAgain": "Revisar de nuevo",
@@ -36663,7 +36663,7 @@
     "suggestionInstall": "Instalar",
     "suggestionUse": "Usar",
     "browseOnline": "Explorar",
-    "browseOnlineLabel": "Explorar traducciones de la comunidad en orca.dev (se abre en tu navegador)"
+    "browseOnlineLabel": "Explorar traducciones de la comunidad en orcafleet.orcatech.online (se abre en tu navegador)"
   },
   "agentCliUpdate": {
     "managedStatus": "Administrado",

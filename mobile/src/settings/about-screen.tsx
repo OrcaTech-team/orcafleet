@@ -65,10 +65,10 @@ export default function AboutScreen({
       <SettingsSection first separatorInset={LIST_LEADING_INSET}>
         <ListRow
           key="website"
-          title="orca.dev"
+          title="orcafleet.orcatech.online"
           leading={<Globe size={18} color={colors.textSecondary} />}
           accessibilityLabel={t('settings.aboutScreen.website', 'Orca website')}
-          onPress={() => openLink('https://orca.dev')}
+          onPress={() => openLink('https://orcafleet.orcatech.online')}
         />
         <ListRow
           key="source"

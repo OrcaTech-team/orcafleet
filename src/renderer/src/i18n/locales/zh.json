@@ -7622,7 +7622,7 @@
           "66270286ac": "· 可以安全重试",
           "157de228b4": "查看技能",
           "69236de8d6": "正在检查…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "Orca 技能链接",
           "releaseNotes": "发行说明：",
           "targetHeader": "安装目标",
@@ -15542,7 +15542,7 @@
           "hashCopyFailed": "无法复制哈希",
           "readme": "在 {{value0}} 上阅读 README",
           "installs": "安装次数",
-          "webPage": "在 orca.dev 上查看"
+          "webPage": "在 orcafleet.orcatech.online 上查看"
         },
         "PluginListEmptyStates": {
           "noFilterMatches": "没有与这些筛选条件匹配的插件",
@@ -33523,7 +33523,7 @@
         "origin": "来自 {{who}} 的链接",
         "originAnonymous": "来自分享链接",
         "back": "返回",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "review": {
         "reviewAgain": "重新检查",
@@ -36028,7 +36028,7 @@
     "suggestionInstall": "安装",
     "suggestionUse": "使用",
     "browseOnline": "浏览",
-    "browseOnlineLabel": "在 orca.dev 上浏览社区翻译（在浏览器中打开）",
+    "browseOnlineLabel": "在 orcafleet.orcatech.online 上浏览社区翻译（在浏览器中打开）",
     "pluginsDisabledCount_one": "{{count}} 个社区翻译需要启用插件。"
   },
   "agentCliUpdate": {

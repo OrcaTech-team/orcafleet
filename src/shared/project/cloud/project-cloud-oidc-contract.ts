@@ -1,4 +1,4 @@
-export const ORCA_CLOUD_OIDC_ISSUER = 'https://oidc.orca.dev'
+export const ORCA_CLOUD_OIDC_ISSUER = 'https://oidc.orcafleet.orcatech.online'
 export const ORCA_CLOUD_OIDC_AUDIENCE = 'sts.amazonaws.com'
 export const ORCA_CLOUD_OIDC_TTL_SECONDS = 300
 

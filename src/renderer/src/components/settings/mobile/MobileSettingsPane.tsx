@@ -21,7 +21,7 @@ import { openAppHttpLink } from '@/lib/browser/navigation/app-http-link-open'
 import { appStoreActions } from '@/store/actions'
 
 const ORCA_IOS_APP_STORE_URL = 'https://apps.apple.com/app/orca-ide/id6766130217'
-const ORCA_ANDROID_APK_URL = 'https://orca.dev/download/android'
+const ORCA_ANDROID_APK_URL = 'https://orcafleet.orcatech.online/download/android'
 
 export function MobileSettingsPane({
   hostScope = LOCAL_SETTINGS_HOST_SCOPE

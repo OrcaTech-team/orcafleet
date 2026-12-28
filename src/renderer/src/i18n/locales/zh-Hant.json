@@ -8669,7 +8669,7 @@
           "66270286ac": "· 你可以安全地重試。",
           "157de228b4": "檢驗技能",
           "69236de8d6": "檢查中…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "Orca 技能連結",
           "releaseNotes": "發行說明：",
           "targetHeader": "安裝目標",
@@ -16560,7 +16560,7 @@
           "hashCopied": "已複製內容雜湊",
           "hashCopyFailed": "無法複製雜湊。",
           "readme": "在 {{value0}} 上閱讀 README",
-          "webPage": "在 orca.dev 上檢視"
+          "webPage": "在 orcafleet.orcatech.online 上檢視"
         },
         "PluginDetailPage": {
           "back": "外掛",
@@ -34459,7 +34459,7 @@
         "origin": "來自 {{who}} 的連結",
         "originAnonymous": "來自共用連結",
         "back": "返回",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "review": {
         "reviewAgain": "重新檢查",
@@ -36028,7 +36028,7 @@
     "suggestionInstall": "安裝",
     "suggestionUse": "使用",
     "browseOnline": "瀏覽",
-    "browseOnlineLabel": "在 orca.dev 瀏覽社群翻譯（在瀏覽器中開啟）",
+    "browseOnlineLabel": "在 orcafleet.orcatech.online 瀏覽社群翻譯（在瀏覽器中開啟）",
     "pluginsDisabledCount_one": "{{count}} 個社群翻譯需要開啟外掛。"
   },
   "agentCliUpdate": {

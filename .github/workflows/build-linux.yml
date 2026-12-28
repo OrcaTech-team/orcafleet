@@ -1,0 +1,60 @@
+name: build-linux
+
+# Builds the desktop app on a GitHub runner (this is where the RAM is) and
+# uploads the built output so it can be run and inspected elsewhere.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: build desktop (linux)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.18.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Build workspace packages
+        run: pnpm run build:packages
+
+      - name: Build CLI
+        run: pnpm run build:cli
+
+      - name: Build electron-vite bundles
+        run: pnpm run build:electron-vite
+
+      - name: Check the build produced something runnable
+        run: |
+          set -euo pipefail
+          test -f out/main/index.js
+          test -f out/preload/index.js || test -d out/preload
+          test -d out/renderer
+          du -sh out
+          find out -maxdepth 2 -type f -name '*.js' | head -20
+
+      - name: Upload the built app
+        uses: actions/upload-artifact@v4
+        with:
+          name: orcafleet-linux-unpacked
+          path: |
+            out
+            resources
+            package.json
+          if-no-files-found: error
+          retention-days: 14

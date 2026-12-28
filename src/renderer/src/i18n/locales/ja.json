@@ -7593,7 +7593,7 @@
           "66270286ac": "・安全にリトライできる。",
           "157de228b4": "スキルを検査",
           "69236de8d6": "確認中…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "Orca のスキルリンク",
           "releaseNotes": "リリースノート:",
           "targetHeader": "インストール対象",
@@ -15535,7 +15535,7 @@
           "hashCopyFailed": "ハッシュをコピーできませんでした。",
           "readme": "{{value0}} で README を読む",
           "installs": "インストール数",
-          "webPage": "orca.dev で見る"
+          "webPage": "orcafleet.orcatech.online で見る"
         },
         "PluginListEmptyStates": {
           "noFilterMatches": "これらのフィルターに一致するプラグインはありません",
@@ -34627,7 +34627,7 @@
         "origin": "{{who}} のリンクから",
         "originAnonymous": "共有リンクから",
         "back": "戻る",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "review": {
         "reviewAgain": "再確認",
@@ -36001,7 +36001,7 @@
     "suggestionInstall": "インストール",
     "suggestionUse": "使用",
     "browseOnline": "参照",
-    "browseOnlineLabel": "orca.dev でコミュニティ翻訳を参照（ブラウザで開きます）",
+    "browseOnlineLabel": "orcafleet.orcatech.online でコミュニティ翻訳を参照（ブラウザで開きます）",
     "pluginsDisabledCount_one": "{{count}} 件のコミュニティ翻訳にはプラグインの有効化が必要です。"
   },
   "agentCliUpdate": {

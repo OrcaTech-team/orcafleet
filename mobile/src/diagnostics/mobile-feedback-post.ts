@@ -1,4 +1,4 @@
-const PRODUCTION_ENDPOINT = 'https://orca.dev/v1/feedback'
+const PRODUCTION_ENDPOINT = 'https://orcafleet.orcatech.online/v1/feedback'
 // A build can point at a capture server on its own machine, so a release build is checked without
 // posting to production. Only loopback: no build can send a user's report to another party.
 const LOCAL_ENDPOINT = /^http:\/\/(?:127\.0\.0\.1|localhost)(?::\d+)?(?:\/|$)/

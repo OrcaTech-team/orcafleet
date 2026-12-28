@@ -8670,7 +8670,7 @@
           "66270286ac": "· Ein erneuter Versuch ist sicher möglich.",
           "157de228b4": "Skill prüfen",
           "69236de8d6": "Wird geprüft…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "Orca-Skill-Link",
           "releaseNotes": "Versionshinweise:",
           "targetHeader": "Installationsziel",
@@ -16561,7 +16561,7 @@
           "hashCopied": "Inhalts-Hash kopiert",
           "hashCopyFailed": "Der Hash konnte nicht kopiert werden.",
           "readme": "README auf {{value0}} lesen",
-          "webPage": "Auf orca.dev ansehen"
+          "webPage": "Auf orcafleet.orcatech.online ansehen"
         },
         "PluginDetailPage": {
           "back": "Plugins",
@@ -34456,7 +34456,7 @@
         "origin": "Aus dem Link von {{who}}",
         "originAnonymous": "Aus einem geteilten Link",
         "back": "Zurück",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "review": {
         "reviewAgain": "Erneut überprüfen",
@@ -36030,7 +36030,7 @@
     "suggestionInstall": "Installieren",
     "suggestionUse": "Verwenden",
     "browseOnline": "Durchsuchen",
-    "browseOnlineLabel": "Community-Übersetzungen auf orca.dev durchsuchen (öffnet sich im Browser)"
+    "browseOnlineLabel": "Community-Übersetzungen auf orcafleet.orcatech.online durchsuchen (öffnet sich im Browser)"
   },
   "agentCliUpdate": {
     "managedStatus": "Verwaltet",

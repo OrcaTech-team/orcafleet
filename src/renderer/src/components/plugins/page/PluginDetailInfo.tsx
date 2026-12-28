@@ -180,7 +180,7 @@ export function PluginDetailInfo({
           <div className="mt-2 flex flex-col items-start border-t border-border/50 pt-2">
             <ExternalLink
               url={webPage}
-              label={t('auto.components.settings.PluginDetailInfo.webPage', 'View on orca.dev')}
+              label={t('auto.components.settings.PluginDetailInfo.webPage', 'View on orcafleet.orcatech.online')}
               systemBrowser
             />
             <ExternalLink

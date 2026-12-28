@@ -7595,7 +7595,7 @@
           "66270286ac": "· 안전하게 다시 시도할 수 있습니다.",
           "157de228b4": "스킬 점검",
           "69236de8d6": "확인 중…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "Orca 스킬 링크",
           "releaseNotes": "릴리스 노트:",
           "targetHeader": "설치 대상",
@@ -15537,7 +15537,7 @@
           "hashCopyFailed": "해시를 복사할 수 없습니다.",
           "readme": "{{value0}}에서 README 읽기",
           "installs": "설치 수",
-          "webPage": "orca.dev에서 보기"
+          "webPage": "orcafleet.orcatech.online에서 보기"
         },
         "PluginListEmptyStates": {
           "noFilterMatches": "이 필터와 일치하는 플러그인이 없습니다",
@@ -34586,7 +34586,7 @@
         "origin": "{{who}}의 링크에서",
         "originAnonymous": "공유 링크에서",
         "back": "뒤로",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "review": {
         "reviewAgain": "다시 검토",
@@ -36031,7 +36031,7 @@
     "suggestionInstall": "설치",
     "suggestionUse": "사용",
     "browseOnline": "찾아보기",
-    "browseOnlineLabel": "orca.dev에서 커뮤니티 번역 둘러보기 (브라우저에서 열림)"
+    "browseOnlineLabel": "orcafleet.orcatech.online에서 커뮤니티 번역 둘러보기 (브라우저에서 열림)"
   },
   "agentCliUpdate": {
     "managedStatus": "관리됨",

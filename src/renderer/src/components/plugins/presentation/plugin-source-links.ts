@@ -87,11 +87,11 @@ export function pluginAuthorGithubUrl(entry: PluginListEntry): string | null {
   return url.hostname === 'github.com' ? `https://github.com/${url.pathname.split('/')[1]}` : null
 }
 
-/** The plugin's public page on orca.dev. Why the key: the site redirects it to the current
+/** The plugin's public page on orcafleet.orcatech.online. Why the key: the site redirects it to the current
  *  owner/repo address, so repository moves and shared repositories need no rules here. */
 export function pluginWebPageUrl(entry: PluginListEntry): string | null {
   return entry.installCountEligible && isQualifiedPluginKey(entry.pluginKey)
-    ? `https://orca.dev/plugins/${entry.pluginKey}`
+    ? `https://orcafleet.orcatech.online/plugins/${entry.pluginKey}`
     : null
 }
 

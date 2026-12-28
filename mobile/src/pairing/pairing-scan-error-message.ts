@@ -7,11 +7,11 @@ function isOrcaInstallUrl(data: string): boolean {
     switch (url.origin) {
       case 'https://apps.apple.com':
         return /^\/(?:[a-z]{2}\/)?app\/(?:[^/]+\/)?id6766130217$/.test(path)
-      // onorca.dev: desktops released before the move to orca.dev show the old host.
-      case 'https://orca.dev':
-      case 'https://www.orca.dev':
-      case 'https://www.onorca.dev':
-      case 'https://onorca.dev':
+      // onorcafleet.orcatech.online: desktops released before the move to orcafleet.orcatech.online show the old host.
+      case 'https://orcafleet.orcatech.online':
+      case 'https://www.orcafleet.orcatech.online':
+      case 'https://www.onorcafleet.orcatech.online':
+      case 'https://onorcafleet.orcatech.online':
         return path === '/download/android'
       // Older desktops offered TestFlight and versioned APK downloads.
       case 'https://testflight.apple.com':

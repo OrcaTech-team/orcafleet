@@ -11,8 +11,8 @@ export type LogStreamChild = ChildProcessByStdio<Writable, Readable, Readable>
 const ORCA_RESPONSIBLE_IDENTIFIERS = new Set([
   'com.stablyai.orca',
   'com.stablyai.orca.helper',
-  'com.stablyai.orca.dev',
-  'com.stablyai.orca.dev.helper',
+  'com.orcafleet.orcatech.online',
+  'com.orcafleet.orcatech.online.helper',
   'com.stablyai.orca.local',
   'com.stablyai.orca.local.helper'
 ])

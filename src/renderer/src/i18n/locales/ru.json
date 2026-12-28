@@ -9048,7 +9048,7 @@
           "66270286ac": "· Можно безопасно повторить попытку.",
           "157de228b4": "Просмотреть навык",
           "69236de8d6": "Проверка…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "Ссылка на навык Orca",
           "releaseNotes": "Примечания к выпуску:",
           "targetHeader": "Место установки",
@@ -17134,7 +17134,7 @@
           "hashCopied": "Хеш содержимого скопирован",
           "hashCopyFailed": "Не удалось скопировать хеш.",
           "readme": "Читать README на {{value0}}",
-          "webPage": "Открыть на orca.dev"
+          "webPage": "Открыть на orcafleet.orcatech.online"
         },
         "PluginDetailPage": {
           "back": "Плагины",
@@ -35246,7 +35246,7 @@
         "origin": "По ссылке от {{who}}",
         "originAnonymous": "По общей ссылке",
         "back": "Назад",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "signInToPublish": "Войти для публикации",
       "lines": "Строк: {{count}}",
@@ -37286,7 +37286,7 @@
     "suggestionInstall": "Установить",
     "suggestionUse": "Использовать",
     "browseOnline": "Обзор",
-    "browseOnlineLabel": "Просмотреть переводы сообщества на orca.dev (откроется в браузере)"
+    "browseOnlineLabel": "Просмотреть переводы сообщества на orcafleet.orcatech.online (откроется в браузере)"
   },
   "agentCliUpdate": {
     "managedStatus": "Управляется",

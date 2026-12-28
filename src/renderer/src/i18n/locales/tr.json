@@ -8670,7 +8670,7 @@
           "66270286ac": "· Güvenle yeniden deneyebilirsiniz.",
           "157de228b4": "Beceriyi incele",
           "69236de8d6": "Kontrol ediliyor…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "Orca beceri bağlantısı",
           "releaseNotes": "Sürüm notları:",
           "targetHeader": "Yükleme Hedefi",
@@ -16564,7 +16564,7 @@
           "hashCopied": "İçerik özeti kopyalandı",
           "hashCopyFailed": "Özet kopyalanamadı.",
           "readme": "README dosyasını {{value0}} üzerinde okuyun",
-          "webPage": "orca.dev'de görüntüle"
+          "webPage": "orcafleet.orcatech.online'de görüntüle"
         },
         "PluginDetailPage": {
           "back": "Eklentiler",
@@ -33328,7 +33328,7 @@
         "origin": "{{who}} tarafından paylaşılan bağlantıdan",
         "originAnonymous": "Paylaşılan bağlantıdan",
         "back": "Geri",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "signInToPublish": "Yayımlamak için oturum aç",
       "stopSharing": "Paylaşımı durdur",
@@ -35901,7 +35901,7 @@
     "suggestionInstall": "Yükle",
     "suggestionUse": "Kullan",
     "browseOnline": "Gözat",
-    "browseOnlineLabel": "orca.dev üzerinde topluluk çevirilerine göz atın (tarayıcınızda açılır)"
+    "browseOnlineLabel": "orcafleet.orcatech.online üzerinde topluluk çevirilerine göz atın (tarayıcınızda açılır)"
   },
   "backgroundWorkerPaused": {
     "title": "Bazı arka plan işleri art arda çöktüğü için duraklatıldı",

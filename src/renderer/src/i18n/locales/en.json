@@ -8684,7 +8684,7 @@
           "66270286ac": "· You can retry safely.",
           "157de228b4": "Inspect skill",
           "69236de8d6": "Checking…",
-          "66cff7a804": "https://app.orca.dev/skills/share/…",
+          "66cff7a804": "https://app.orcafleet.orcatech.online/skills/share/…",
           "93eb0fe8c7": "OrcaFleet skill link",
           "releaseNotes": "Release notes:",
           "targetHeader": "Installation Target",
@@ -16669,7 +16669,7 @@
           "hashCopyFailed": "Couldn't copy the hash.",
           "readme": "Read the README on {{value0}}",
           "installs": "Installs",
-          "webPage": "View on orca.dev"
+          "webPage": "View on orcafleet.orcatech.online"
         },
         "PluginListEmptyStates": {
           "noFilterMatches": "No plugins match these filters",
@@ -34015,7 +34015,7 @@
         "origin": "From {{who}}'s link",
         "originAnonymous": "From a shared link",
         "back": "Back",
-        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
+        "linkPlaceholder": "https://app.orcafleet.orcatech.online/bots/share/…"
       },
       "review": {
         "reviewAgain": "Review again",
@@ -36080,7 +36080,7 @@
     "suggestionInstall": "Install",
     "suggestionUse": "Use",
     "browseOnline": "Browse",
-    "browseOnlineLabel": "Browse community translations on orca.dev (opens in your browser)"
+    "browseOnlineLabel": "Browse community translations on orcafleet.orcatech.online (opens in your browser)"
   },
   "agentCliUpdate": {
     "managedStatus": "Managed",

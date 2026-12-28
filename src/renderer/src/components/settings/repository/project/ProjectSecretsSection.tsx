@@ -28,7 +28,7 @@ import {
 import { ProjectSecretRow } from './ProjectSecretRow'
 import { useProjectSecretsState } from './use-project-secrets-state'
 
-const SECRETS_DOCS_URL = 'https://orca.dev/docs/model/secrets-and-environment'
+const SECRETS_DOCS_URL = 'https://orcafleet.orcatech.online/docs/model/secrets-and-environment'
 
 type ProjectSecretsSectionProps = {
   project: Project | null

@@ -27,7 +27,7 @@ const CONNECTED_AUTH_STATUS: OrcaProfileAuthStatus = {
   capabilities: {
     flags: { 'account.selfDelete': true },
     refreshedAt: 1_700_000_000_000,
-    consoleOrigin: 'https://console.onorca.dev'
+    consoleOrigin: 'https://console.onorcafleet.orcatech.online'
   }
 }
 

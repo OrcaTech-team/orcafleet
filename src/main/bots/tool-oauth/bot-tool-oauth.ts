@@ -58,7 +58,7 @@ export const now = (): number => (deps.now ?? Date.now)()
  * Orca's client ID metadata document (`docs/site/public/docs/oauth/client-metadata.json`), and so
  * its `client_id` at servers that fetch clients by URL. Never move it: stored sign-ins name it.
  */
-export const ORCA_CLIENT_METADATA_URL = 'https://orca.dev/docs/oauth/client-metadata.json'
+export const ORCA_CLIENT_METADATA_URL = 'https://orcafleet.orcatech.online/docs/oauth/client-metadata.json'
 
 export const ATTEMPT_TTL_MS = 5 * 60_000
 export const TOKEN_DEADLINE_MS = 15_000

@@ -14,9 +14,9 @@ export type GoogleConsoleStep = 'project' | 'apis' | 'branding' | 'links' | 'pub
 
 /** What a personal app's Branding page gets so Publish unlocks; Google doesn't check them before verification. */
 export const GOOGLE_PERSONAL_APP_LINKS = {
-  homePage: 'https://www.onorca.dev',
-  privacyPolicy: 'https://www.onorca.dev/privacy',
-  authorizedDomain: 'onorca.dev'
+  homePage: 'https://www.onorcafleet.orcatech.online',
+  privacyPolicy: 'https://www.onorcafleet.orcatech.online/privacy',
+  authorizedDomain: 'onorcafleet.orcatech.online'
 } as const
 
 /** The APIs to turn on for these choices; the People API (name lookup) always comes first. */
