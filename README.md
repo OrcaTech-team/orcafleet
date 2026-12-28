@@ -15,6 +15,10 @@
 
 ![The OrcaFleet desktop app on a first run, with the Home workspace open](docs/screenshots/first-run.png)
 
+![A short screen recording: a workspace terminal in OrcaFleet running git commands](docs/media/orcafleet-demo.gif)
+
+[Watch the recording (MP4, 34 s)](docs/media/orcafleet-demo.mp4)
+
 ## What it is
 
 A coding agent is only as useful as the workspace you put it in. OrcaFleet gives every agent its own git

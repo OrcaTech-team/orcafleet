@@ -179,3 +179,5 @@ ci-shards/
 # The screenshots the README shows are ours and belong in the repository.
 !docs/screenshots/
 !docs/screenshots/**
+!docs/media/
+!docs/media/**
