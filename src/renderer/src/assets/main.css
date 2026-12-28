@@ -2842,16 +2842,22 @@ html.native-shell body > .status-bar-change-notice-card {
 }
 
 /* Custom titlebars hide native app identity; invert the white SVG in light mode for contrast. */
+/* The mark is dark-on-transparent, so it sits on a light chip to stay visible on the dark titlebar. */
 .titlebar-logo {
-  height: 16px;
+  height: 14px;
+  width: auto;
   flex-shrink: 0;
-  margin: 0 4px 0 10px;
-  opacity: 0.75;
+  box-sizing: content-box;
+  margin: 0 6px 0 10px;
+  padding: 3px;
+  border-radius: 5px;
+  background: #f5f5f5;
+  opacity: 1;
 }
 
 /* .dark lives on the root; descendant :not(.dark) would also match dark mode. */
 :root:not(.dark) .titlebar-logo {
-  filter: invert(1);
+  filter: none;
 }
 
 /* Fixed window controls replace hidden native chrome in every layout mode. */
