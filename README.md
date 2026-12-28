@@ -13,9 +13,7 @@
   <img alt="Build" src="https://github.com/OrcaTech-team/orcafleet/actions/workflows/build-linux.yml/badge.svg" />
 </p>
 
-![The OrcaFleet desktop app on a first run, with the Home workspace open](docs/screenshots/first-run.png)
-
-![A short screen recording: a workspace terminal in OrcaFleet running git commands](docs/media/orcafleet-demo.gif)
+![A 26-second recording of OrcaFleet: two worktrees open side by side, each with its own terminal running git commands](docs/media/orcafleet-demo.gif)
 
 [Watch the recording (MP4, 26 s)](docs/media/orcafleet-demo.mp4)
 
