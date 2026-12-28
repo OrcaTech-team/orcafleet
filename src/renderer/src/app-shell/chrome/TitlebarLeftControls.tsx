@@ -236,7 +236,14 @@ export function TitlebarLeftControls({ layout }: { layout: AppChromeLayout }): R
           </Tooltip>
         )}
         {hasCustomTitleBar && showLogo && (
-          <img src={logo} alt="" aria-hidden className="titlebar-logo" />
+          <div className="titlebar-brand">
+            <img src={logo} alt="" aria-hidden className="titlebar-logo" />
+            {showAppName && !isSecondaryWindow && (
+              <span className="titlebar-brand-name" aria-label={t('auto.App.5096cbbc86', 'OrcaFleet')}>
+                {t('auto.App.5096cbbc86', 'OrcaFleet')}
+              </span>
+            )}
+          </div>
         )}
         {showSidebar && !hasCustomTitleBar && showAppName && !isSecondaryWindow && (
           <ContextMenu onOpenChange={setAppNameMenuOpen}>
