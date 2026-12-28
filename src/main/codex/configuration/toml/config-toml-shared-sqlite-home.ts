@@ -6,7 +6,7 @@ import {
   updateTomlLineScanState
 } from './config-toml-line-scan'
 
-// An account home's databases live with the shared history store; the line is Orca's, per home.
+// An account home's databases live with the shared history store; the line is OrcaFleet's, per home.
 export const CODEX_SHARED_SQLITE_HOME_MARKER = '# orca: Codex history shared across accounts'
 
 /** Remove Orca's line so it never reaches the user's own ~/.codex config. */
@@ -52,7 +52,7 @@ function isTopLevelSqliteHomeLine(line: string): boolean {
   return key?.value === 'sqlite_home' && /^\s*=/.test(line.slice(key.end))
 }
 
-/** The top-level sqlite_home line (the user's or Orca's), or null when the config has none. */
+/** The top-level sqlite_home line (the user's or OrcaFleet's), or null when the config has none. */
 function findTopLevelSqliteHomeLine(config: string): string | null {
   let scan = createTomlLineScanState()
   for (const line of config.split('\n')) {

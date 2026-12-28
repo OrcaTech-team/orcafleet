@@ -249,7 +249,7 @@ export function useBotThreadReplies(hostId: ExecutionHostId | null): boolean {
   return useCatalogRead((): boolean => (hostId ? readBotThreadReplies(hostId) : false))
 }
 
-/** Whether the host's Orca Cloud takes webhooks; undefined from an older host, which doesn't say, or for no host. */
+/** Whether the host's OrcaFleet Cloud takes webhooks; undefined from an older host, which doesn't say, or for no host. */
 export function useBotWebhooks(hostId: ExecutionHostId | null): boolean | undefined {
   return useCatalogRead((): boolean | undefined => (hostId ? readBotWebhooks(hostId) : undefined))
 }

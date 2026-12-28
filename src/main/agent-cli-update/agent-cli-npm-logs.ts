@@ -246,7 +246,7 @@ function isInsideTempDir(candidate: string, dir: string, realDir: string): boole
   )
 }
 
-/** Strips npm's "A complete log..." lines when they point inside Orca's soon-to-be-deleted temp dir. */
+/** Strips npm's "A complete log..." lines when they point inside OrcaFleet's soon-to-be-deleted temp dir. */
 export function stripTempLogPointerLines(lines: string[], dir: string, realDir: string): string[] {
   const kept: string[] = []
   for (let i = 0; i < lines.length; i++) {

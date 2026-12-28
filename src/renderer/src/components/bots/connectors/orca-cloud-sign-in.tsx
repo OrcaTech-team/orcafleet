@@ -80,28 +80,28 @@ export function OrcaCloudSignInButton({
   return <SignInButton {...props} busy={busy} onClick={start} />
 }
 
-/** "<what> connects through Orca Cloud. Sign in to Orca to continue." */
+/** "<what> connects through OrcaFleet Cloud. Sign in to OrcaFleet to continue." */
 export function orcaCloudSignInReason(what: 'slack' | 'github' | 'linear' | 'discord'): string {
   switch (what) {
     case 'slack':
       return translate(
         'bots.cloudSignIn.slack',
-        'Slack connects through Orca Cloud. Sign in to Orca to continue.'
+        'Slack connects through OrcaFleet Cloud. Sign in to OrcaFleet to continue.'
       )
     case 'github':
       return translate(
         'bots.cloudSignIn.github',
-        'GitHub connects through Orca Cloud. Sign in to Orca to continue.'
+        'GitHub connects through OrcaFleet Cloud. Sign in to OrcaFleet to continue.'
       )
     case 'linear':
       return translate(
         'bots.cloudSignIn.linear',
-        'Linear connects through Orca Cloud. Sign in to Orca to continue.'
+        'Linear connects through OrcaFleet Cloud. Sign in to OrcaFleet to continue.'
       )
     case 'discord':
       return translate(
         'bots.cloudSignIn.discord',
-        'Discord connects through Orca Cloud. Sign in to Orca to continue.'
+        'Discord connects through OrcaFleet Cloud. Sign in to OrcaFleet to continue.'
       )
   }
 }

@@ -1,4 +1,4 @@
-// The Slack mirror routes (`slack.mirror`): the owner's Orca-typed messages posted into the chat's
+// The Slack mirror routes (`slack.mirror`): the owner's OrcaFleet-typed messages posted into the chat's
 // Slack thread under their name. Mirror of cloud/packages/connector-contract's slack-mirror messages.
 import * as z from 'zod'
 import { lazyZodSchema } from '../schema/lazy-zod-schema'

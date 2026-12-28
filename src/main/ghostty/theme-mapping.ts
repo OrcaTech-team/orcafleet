@@ -152,7 +152,7 @@ async function resolveTheme(
     return { selection: builtIn, name: builtIn, dividerColor }
   }
   const fileName = normalizeTerminalThemeName(ghosttyThemeFileName(themeName))
-  // Ghostty's palette differs from Orca's same-named built-in, so the label tells the two apart.
+  // Ghostty's palette differs from OrcaFleet's same-named built-in, so the label tells the two apart.
   let name = builtIn ? `${fileName} (Ghostty)` : fileName
   // The ASCII slug can be identical for unrelated names. Match the saved name before allocating an id.
   const themes = [...claimedThemes.values(), ...existingThemes]

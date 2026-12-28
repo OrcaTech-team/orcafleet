@@ -14,7 +14,7 @@ const server = {
   sharedProcess: false
 }
 
-/** An organization's Claude settings refuse Orca's servers: the Claude row says so. */
+/** An organization's Claude settings refuse OrcaFleet's servers: the Claude row says so. */
 export const blockedForClaude = defineFixture({
   width: 720,
   render: () => (

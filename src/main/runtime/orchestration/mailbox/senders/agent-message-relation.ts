@@ -87,7 +87,7 @@ function dispatchWorkerLineage(
     : UNKNOWN
 }
 
-/** A paired server's worker for this Run (worker-start --on): 'worker' when this Orca's own receipt
+/** A paired server's worker for this Run (worker-start --on): 'worker' when this OrcaFleet's own receipt
  *  of the start names the recipient as its asker, as a local Dispatch's creator does. */
 function remoteWorkerLineage(
   db: OrchestrationDb,
@@ -153,7 +153,7 @@ export function agentMessageLineage(args: RelationArgs): Lineage {
       args.recipient === `run:${runId}`
         ? runCoordinatorKey(run)
         : resolveOrchestrationParty(args.recipient, db)
-    // A paired server's worker has no Dispatch here: only Orca's own report of its start counts.
+    // A paired server's worker has no Dispatch here: only OrcaFleet's own report of its start counts.
     if (
       args.startOutcomeDispatchId &&
       !db.dispatches.getDispatchContextById(args.startOutcomeDispatchId)

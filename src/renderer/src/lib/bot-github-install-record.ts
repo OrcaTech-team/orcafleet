@@ -239,7 +239,7 @@ export function expandGitHubInstall(): void {
   update({ surface: 'dialog' })
 }
 
-/** A trip to GitHub's install page: in Orca's browser the dialog minimizes so the page is free. */
+/** A trip to GitHub's install page: in OrcaFleet's browser the dialog minimizes so the page is free. */
 export function tripToGitHubInstall(
   destinationHost: ExecutionHostId,
   destination: HttpLinkDestination,

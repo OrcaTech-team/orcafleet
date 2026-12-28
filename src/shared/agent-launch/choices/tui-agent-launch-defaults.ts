@@ -235,7 +235,7 @@ export function resolvedTuiAgentArgsBypassPermissions(
   )
 }
 
-/** The env a terminal launch of this agent gets; the user's own entries win over Orca's. */
+/** The env a terminal launch of this agent gets; the user's own entries win over OrcaFleet's. */
 export function resolveTuiAgentLaunchEnv(
   agent: string,
   settings: AgentLaunchProfileSettings | null | undefined,

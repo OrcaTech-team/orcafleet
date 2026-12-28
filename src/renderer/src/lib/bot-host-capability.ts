@@ -27,7 +27,7 @@ export function pairedBotHostStatus(
   return isRuntimeHostContactRevoked(entry) ? null : (lastVerifiedRuntimeStatus(entry) ?? null)
 }
 
-/** Whether the host's Orca has `capability`; this app's own runtime is this build, so it does. */
+/** Whether the host's OrcaFleet has `capability`; this app's own runtime is this build, so it does. */
 export function botHostHasCapability(
   hostId: ExecutionHostId,
   capability: string,

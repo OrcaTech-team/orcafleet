@@ -28,7 +28,7 @@ function toolName({ name }: ToolCallUpdate): string | undefined {
 }
 
 // An edit's input shows only one match, and a write's input omits the lines it replaced.
-// Use mcode's unified patch as Orca's Diff result instead of its numbered preview.
+// Use mcode's unified patch as OrcaFleet's Diff result instead of its numbered preview.
 function normalizeToolUpdate(update: ToolCallUpdate): ToolCallUpdate {
   const input = update.rawInput
   if (update.status !== 'completed' || !isPlainRecord(input)) {

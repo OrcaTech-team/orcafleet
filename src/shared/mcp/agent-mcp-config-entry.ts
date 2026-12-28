@@ -1,4 +1,4 @@
-// One MCP server entry as an agent's own config (or a pasted config) spells it, read into Orca's
+// One MCP server entry as an agent's own config (or a pasted config) spells it, read into OrcaFleet's
 // server shape. An entry Orca can't carry faithfully reads as null, so it stays in the agent.
 import {
   BOT_TOOL_NAME_PATTERN,

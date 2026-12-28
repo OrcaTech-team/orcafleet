@@ -21,7 +21,7 @@ const probes = new Map<
 >()
 const MAX_PROBES = 32
 
-/** managedCopy: no CLI on this host's PATH, so Orca's own copy answered. */
+/** managedCopy: no CLI on this host's PATH, so OrcaFleet's own copy answered. */
 type OpenCodeCredentialBackendDetection = {
   backend: OpenCodeCredentialBackend
   managedCopy: boolean

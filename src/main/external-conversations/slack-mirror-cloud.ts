@@ -1,4 +1,4 @@
-// The Slack mirror's calls to Orca Cloud, and what of a person's message they carry.
+// The Slack mirror's calls to OrcaFleet Cloud, and what of a person's message they carry.
 import { readFile } from 'node:fs/promises'
 import { basename } from 'node:path'
 import * as z from 'zod'
@@ -152,7 +152,7 @@ export async function postSlackMirrorMessage(
     text,
     ...(staged.fileIds.length > 0 ? { files: staged.fileIds } : {}),
     author: {
-      orcaName: sliceAtCodeUnitLimit(message.orcaName, 80) || 'Orca',
+      orcaName: sliceAtCodeUnitLimit(message.orcaName, 80) || 'OrcaFleet',
       ...slackMirrorTypist(message.body)
     }
   }

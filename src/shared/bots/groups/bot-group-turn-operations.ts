@@ -178,7 +178,7 @@ export const isCommandTurn = (send: AgentJournalSubmission, turnItemId: string):
   structuredAgentSessionCommandTurn(send.clientMessageId).itemId === turnItemId
 
 /** The group operation of the newest turn through this one that a message opened: a turn the agent
- *  opened on its own, as a background task's end wakes it, or Orca's continue opened, continues
+ *  opened on its own, as a background task's end wakes it, or OrcaFleet's continue opened, continues
  *  the one before it, past any compaction. */
 export function botGroupLatestOperation(
   snapshot: GroupJournal,

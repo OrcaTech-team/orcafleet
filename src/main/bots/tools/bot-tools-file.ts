@@ -1,4 +1,4 @@
-// A bot's own tools: a file in its home folder that Orca hands each of the bot's chats at launch (Claude
+// A bot's own tools: a file in its home folder that OrcaFleet hands each of the bot's chats at launch (Claude
 // as extra MCP config, Codex as thread config), so nothing is written to the owner's own agent config.
 import { mkdir } from 'node:fs/promises'
 import { dirname } from 'node:path'
@@ -338,7 +338,7 @@ function ownTool(
   return {
     name: server.name,
     detail: redactedBotToolDetail(server),
-    // A tool with saved values or Orca's own sign-in goes through Orca's relay; its CLI never signs in.
+    // A tool with saved values or Orca's own sign-in goes through OrcaFleet's relay; its CLI never signs in.
     remote: 'url' in server && !server.credential,
     ...(signIn ? { signIn } : {}),
     ...(fix === 'key' ? { keyMissing: true as const } : {})

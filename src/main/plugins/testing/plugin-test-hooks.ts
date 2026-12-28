@@ -74,7 +74,7 @@ function workerEntryUrl(): string | null {
   }
 }
 
-/** The worker's module graph: its files load and resolve as Orca's worker host does, not as
+/** The worker's module graph: its files load and resolve as OrcaFleet's worker host does, not as
  *  frame modules (Node resolution, packages allowed, `.ts`/`.mts` only, no `orca` at run time). */
 const workerModules = new Set<string>()
 const workerEntry = workerEntryUrl()
@@ -125,7 +125,7 @@ export async function resolve(
     return resolveWorkerImport(specifier, context, nextResolve)
   }
   const parent = context.parentURL ? pluginRelativePath(context.parentURL) : null
-  // Only a plugin's own module imports by Orca's rules; the entry point's parent is a folder.
+  // Only a plugin's own module imports by OrcaFleet's rules; the entry point's parent is a folder.
   const from = parent !== null && SCRIPT_FILE.test(parent) ? parent : null
   const relativeImport = specifier.startsWith('.') || specifier.startsWith('/')
   // Tests may import any package Node can; plugin sources get Orca's rules, so a test fails where

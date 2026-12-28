@@ -17,7 +17,7 @@ const FileRecordSchema = lazyZodSchema(() =>
     created: z.boolean(),
     /** The JSON file had no servers' table before Orca added one. */
     addedTable: z.boolean(),
-    /** The file without Orca's entries (null: no file), as of Orca's last write. */
+    /** The file without Orca's entries (null: no file), as of OrcaFleet's last write. */
     before: z.string().nullable(),
     /** The whole file as Orca last wrote it; while it still reads so, `before` is exact. */
     written: z.string(),

@@ -181,7 +181,7 @@ export function stampWorkerChatActsFor(
   }
 }
 
-/** By chat id (its /clear root): the teammate's own when Orca's record says it acts for them alone.
+/** By chat id (its /clear root): the teammate's own when OrcaFleet's record says it acts for them alone.
  *  Whose, not access: it lists their own chats first, never hides another's. */
 export function botShareChatIsTheirs(
   sources: BotConversationActsForSources,

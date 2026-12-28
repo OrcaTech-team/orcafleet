@@ -221,7 +221,7 @@ export class TerminalWorkerApprovalHolds
     if (!hold || hold.dispatch.id !== input.dispatchId || !this.stillBound(hold)) {
       return notOpen
     }
-    // A helper's dialog is never drawn while Orca holds its hook: only a lead's screen is read first.
+    // A helper's dialog is never drawn while OrcaFleet holds its hook: only a lead's screen is read first.
     const before =
       hold.helper === undefined
         ? await firstWithin(this.deps.setTimer, () => this.deps.readScreen(hold.paneKey))

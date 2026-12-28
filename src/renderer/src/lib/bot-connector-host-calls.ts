@@ -58,7 +58,7 @@ import { CONNECT_UPDATE_HOST } from '@/lib/host-copy/bot-host-copy'
 import { botHostTarget } from './bot-hosts'
 import { BOTS_SLACK_SCOPED_REMOVE_RUNTIME_CAPABILITY } from '../../../shared/bot-runtime-capabilities'
 
-/** A trip's end: the linked account, or null when it ends at "Open Orca" and its deep link redeems. */
+/** A trip's end: the linked account, or null when it ends at "Open OrcaFleet" and its deep link redeems. */
 export type ConnectorTripResult = BotSlackResult<ConnectorConnectRedeem | null>
 export type ConnectorTripWait =
   | { state: 'waiting' }
@@ -126,7 +126,7 @@ export function botSlackCalls(hostId: ExecutionHostId) {
               : BOT_SLACK_DESKTOP_ERRORS.failed
         })
       ),
-    /** A one-time code this desktop's own Orca account redeems to create the bot's app. */
+    /** A one-time code this desktop's own OrcaFleet account redeems to create the bot's app. */
     handOff: (args: { botId: string; teamId: string }) =>
       call<ConnectorBotSlackHandOffResponse>(hostId, 'bots.slack.handOff', args),
     /** After a hand-off: the host records the app as its cloud reads it. */

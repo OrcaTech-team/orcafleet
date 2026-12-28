@@ -58,7 +58,7 @@ export type BotShareScopedView = EveryScopedMethod<{
     sessionId: string,
     inScope?: (sessionId: string) => boolean
   ) => boolean
-  /** The protocol and capabilities a teammate's Orca checks; nothing of the owner's computer. */
+  /** The protocol and capabilities a teammate's OrcaFleet checks; nothing of the owner's computer. */
   'status.get': (status: RuntimeStatus) => RuntimeStatus
   /** The host account's Linear and GitHub links, without install links or other agents' ids. */
   'bots.linear.state': (state: ConnectorLinearState) => ConnectorLinearState

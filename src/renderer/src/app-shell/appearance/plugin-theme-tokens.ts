@@ -163,7 +163,7 @@ export const HOST_PILL_OUTLINE_MIX_TOKEN = '--worktree-host-pill-outline-mix'
 const HOST_PILL_OUTLINE_MIX = 40
 
 /**
- * How much sidebar text the selected card's host pill outline mixes into the sidebar: Orca's 40%,
+ * How much sidebar text the selected card's host pill outline mixes into the sidebar: OrcaFleet's 40%,
  * raised to the smallest mix that stands out from the selected wash painted over the sidebar.
  */
 export function hostPillOutlineMixOver(foreground: Rgba, sidebar: Rgba, wash: Rgba | null): number {

@@ -193,7 +193,7 @@ export function describeBrowserLoadFailure(
   }
 }
 
-/** Chromium's net errors run from -1 to -999; certificate errors and Orca's own codes have their own pages. */
+/** Chromium's net errors run from -1 to -999; certificate errors and OrcaFleet's own codes have their own pages. */
 export function isBrowserNetworkLoadFailure(loadError: BrowserLoadError): boolean {
   return (
     loadError.code < 0 && loadError.code > -1000 && !isChromiumCertificateErrorCode(loadError.code)

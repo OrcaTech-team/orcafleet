@@ -1,4 +1,4 @@
-// Whom a bot chat's turns are for, from Orca's acting-for record: the one place that decides what of
+// Whom a bot chat's turns are for, from OrcaFleet's acting-for record: the one place that decides what of
 // the owner's a turn hears, and who it is told is asking.
 import { isOrcaSessionId } from '../../../shared/agent-session/identity/orca-session-address'
 import type { BotAgent } from '../../../shared/bot-types'
@@ -47,8 +47,8 @@ export function botTurnScope(audience: BotTurnAudience): BotTurnScope {
 function teammatesLine(people: readonly BotTurnTeammate[], agent: BotAgent | undefined): string {
   const who = quotedNames(people, agent)
   return people.length === 1
-    ? `[Orca: this chat is ${who}'s, a teammate your owner shared you with. Messages here are from ${who}, not your owner.]`
-    : `[Orca: this chat is for ${who}, teammates your owner shared you with. Messages here are from them, not your owner.]`
+    ? `[OrcaFleet: this chat is ${who}'s, a teammate your owner shared you with. Messages here are from ${who}, not your owner.]`
+    : `[OrcaFleet: this chat is for ${who}, teammates your owner shared you with. Messages here are from them, not your owner.]`
 }
 
 /** The line naming who asks this turn's message: its typist when that isn't whom the chat is for
@@ -61,7 +61,7 @@ export function botTurnAskerLine(
   const chatLine = audience.kind === 'teammates' ? teammatesLine(audience.people, agent) : null
   if (typist === 'owner') {
     return audience.kind === 'teammates'
-      ? `[Orca: this message is from your owner, in ${quotedNames(audience.people, agent)}'s chat.]`
+      ? `[OrcaFleet: this message is from your owner, in ${quotedNames(audience.people, agent)}'s chat.]`
       : chatLine
   }
   const teammate = typist ? teammateOf(typist) : null
@@ -70,7 +70,7 @@ export function botTurnAskerLine(
     audience.people.length === 1 &&
     audience.people[0]!.accountId === teammate?.accountId
   return teammate && !chatIsTheirs
-    ? `[Orca: this message is from ${quotedNames([teammate], agent)}, a teammate your owner shared you with, not your owner.]`
+    ? `[OrcaFleet: this message is from ${quotedNames([teammate], agent)}, a teammate your owner shared you with, not your owner.]`
     : chatLine
 }
 
@@ -89,7 +89,7 @@ function teammateOf(asker: BotRequestAsker): BotTurnTeammate | null {
   return accountId ? { accountId, name: asker.name ?? accountId } : null
 }
 
-/** From a chat's acting-for record, the same for every channel; undefined when Orca hasn't
+/** From a chat's acting-for record, the same for every channel; undefined when OrcaFleet hasn't
  *  recorded one. A chat naming any teammate is theirs, never the owner's. */
 export function botTurnAudienceOf(
   actsFor: readonly BotRequestAsker[] | undefined

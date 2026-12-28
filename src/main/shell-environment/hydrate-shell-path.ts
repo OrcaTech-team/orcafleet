@@ -98,7 +98,7 @@ function applyLaunchPath(env: NodeJS.ProcessEnv, key: string, value: string | nu
   env[key] = value
 }
 
-/** Copy `env` with Orca's launch PATH, so profiles add their entries to a clean PATH, not Orca's merged one. */
+/** Copy `env` with Orca's launch PATH, so profiles add their entries to a clean PATH, not OrcaFleet's merged one. */
 export function withLaunchPath(env: NodeJS.ProcessEnv): NodeJS.ProcessEnv {
   const next = { ...env }
   applyLaunchPath(

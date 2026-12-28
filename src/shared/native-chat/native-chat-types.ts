@@ -312,7 +312,7 @@ export type NativeChatMessage = NativeChatJournalRowFields & {
    *  a Slack message's markup as Slack shows it (see `slackMarkupShownText`). Display only. */
   drawnMarkdown?: string
   /** On Orca's own turn to a bot it just created: a notice row, never the person's bubble. On an
-   *  owner's card answer: nothing, since the card shows its receipt. On Orca's turn handing the bot a
+   *  owner's card answer: nothing, since the card shows its receipt. On OrcaFleet's turn handing the bot a
    *  workspace: a divider, and the owner's goal as their words. */
   orcaNotice?: 'bot-created' | 'card-answer' | 'took-over'
   restartContinuation?: true

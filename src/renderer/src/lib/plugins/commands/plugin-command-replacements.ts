@@ -7,7 +7,7 @@ import {
 } from '@/store/plugins/catalog/plugin-contribution-catalog'
 import { isWorkspaceScopedPluginContext } from '../../../../../shared/plugins/contributions/plugin-command-contribution'
 
-/** Past this a replacing command's worker is not waited for: Orca's own action runs. */
+/** Past this a replacing command's worker is not waited for: OrcaFleet's own action runs. */
 export const PLUGIN_REPLACEMENT_TIMEOUT_MS = 2_000
 /** Extra wait for main's answer before falling back on our own, should main never answer. */
 export const PLUGIN_REPLACEMENT_UNANSWERED_GRACE_MS = 1_000

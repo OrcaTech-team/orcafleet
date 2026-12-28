@@ -39,7 +39,7 @@ export function botToolSignInWords(
   face: BotToolSignInFace | null,
   t: Translate,
   name: string,
-  /** The computer the bot runs on, for "Update Orca on …". */
+  /** The computer the bot runs on, for "Update OrcaFleet on …". */
   hostName: string | null = null
 ): { line: string | null; need: string | null } {
   switch (face) {
@@ -210,16 +210,16 @@ export function useBotToolSignInAction(
   }
 }
 
-/** A row's short "Update Orca on <host>". */
+/** A row's short "Update OrcaFleet on <host>". */
 function updateRowLine(t: Translate, host: string | null): string {
   return host
-    ? t('bots.toolApp.updateHostShort', 'Update Orca on {{host}}', { host })
-    : t('bots.toolApp.updateServerShort', 'Update Orca on the server')
+    ? t('bots.toolApp.updateHostShort', 'Update OrcaFleet on {{host}}', { host })
+    : t('bots.toolApp.updateServerShort', 'Update OrcaFleet on the server')
 }
 
-/** "Update Orca on <host> to sign in to apps", for a host whose Orca can't sign in for this device. */
+/** "Update OrcaFleet on <host> to sign in to apps", for a host whose Orca can't sign in for this device. */
 export function updateLine(t: Translate, host: string | null): string {
   return host
-    ? t('bots.toolApp.updateHost', 'Update Orca on {{host}} to sign in to apps', { host })
-    : t('bots.toolApp.updateServer', 'Update Orca on the server to sign in to apps')
+    ? t('bots.toolApp.updateHost', 'Update OrcaFleet on {{host}} to sign in to apps', { host })
+    : t('bots.toolApp.updateServer', 'Update OrcaFleet on the server to sign in to apps')
 }

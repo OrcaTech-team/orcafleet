@@ -154,6 +154,6 @@ export function withNativeChatSideChatCommands(
     argumentHint: copy.argumentHint,
     orcaOwned: true
   }))
-  // Ahead of the agent's own, as Orca's built-ins are, so a long catalog never pushes them out.
+  // Ahead of the agent's own, as OrcaFleet's built-ins are, so a long catalog never pushes them out.
   return [...rows, ...commands.filter(({ name }) => !isNativeChatSideChatCommand(name))]
 }

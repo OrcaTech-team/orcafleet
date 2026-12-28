@@ -45,7 +45,7 @@ export type AgentCliModelRequirement = {
   minVersion: string
 }
 
-/** The user's own CLI on a host, with a newer release out; Orca's own copies never appear here. */
+/** The user's own CLI on a host, with a newer release out; OrcaFleet's own copies never appear here. */
 export type AgentCliUpdate = {
   agent: AgentCliUpdateAgent
   installedVersion: string

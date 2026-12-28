@@ -145,7 +145,7 @@ export function projectQueuedMessageCards(
     submitted.length === 0 ? submitted : submitted.filter((row) => row.dispatchState !== 'rejected')
   )
   const sorted = [...queuedMessages].sort((left, right) => left.position - right.position)
-  // Only the queue's next card may interrupt; cards not drawn here (mail, Orca's own sends) count.
+  // Only the queue's next card may interrupt; cards not drawn here (mail, OrcaFleet's own sends) count.
   const leading = sorted.find(
     (message) => message.state === 'waiting' && !message.paused && !handedOff.has(message.messageId)
   )?.messageId

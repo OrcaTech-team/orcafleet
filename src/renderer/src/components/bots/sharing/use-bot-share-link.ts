@@ -51,7 +51,7 @@ export type LinkRead =
   | { kind: 'offline'; error: string | null }
   | { kind: 'signIn' }
 
-/** The bot's live link, read from Orca Cloud when the caller doesn't know it. */
+/** The bot's live link, read from OrcaFleet Cloud when the caller doesn't know it. */
 export function useBotShareLink(
   bot: BotRef,
   known: BotShareLink | null | undefined,

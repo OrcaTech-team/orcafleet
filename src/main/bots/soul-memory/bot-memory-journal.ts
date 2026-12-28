@@ -23,11 +23,11 @@ export type JournalItem = Pick<BotItem, 'number' | 'title' | 'status' | 'links'>
 
 const ASKER_SOURCE_NAMES: Record<BotRequestPerson['source'], string> = {
   ...CONNECTOR_SOURCE_NAMES,
-  orca: 'Orca'
+  orca: 'OrcaFleet'
 }
 
 /** The label a close for someone other than the owner carries, so the journal never reads as the
- *  owner's work; null for the owner. `askers` is null when Orca can't tell whom it was for. */
+ *  owner's work; null for the owner. `askers` is null when OrcaFleet can't tell whom it was for. */
 function journalCloserLabel(askers: readonly BotRequestAsker[] | null): string | null {
   if (askers && actsForOwner(askers)) {
     return null

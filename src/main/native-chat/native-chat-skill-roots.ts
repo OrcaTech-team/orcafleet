@@ -1,4 +1,4 @@
-// The skill folders a chat loads beside the agent's own: Orca's visuals skill, then each linked project's.
+// The skill folders a chat loads beside the agent's own: OrcaFleet's visuals skill, then each linked project's.
 
 /** One skills folder, in the shapes the agents take it. */
 export type NativeChatSkillRoot = {

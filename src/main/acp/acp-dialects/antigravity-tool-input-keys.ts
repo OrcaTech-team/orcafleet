@@ -68,7 +68,7 @@ function aliasEdits(value: unknown): unknown {
     : value
 }
 
-/** agy's tool input with its capitalised spellings mapped to the ones Orca's rows read. */
+/** agy's tool input with its capitalised spellings mapped to the ones OrcaFleet's rows read. */
 export function aliasAntigravityToolInputKeys(input: unknown): unknown {
   if (!isPlainRecord(input)) {
     return input

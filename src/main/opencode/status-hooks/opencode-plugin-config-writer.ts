@@ -24,7 +24,7 @@ type InspectedFile = { contents: string | null; isLink: boolean; isForeign: bool
 function inspectFile(path: string): InspectedFile {
   try {
     const folder = dirname(path)
-    // A linked `-tui` folder holds the user's files, not Orca's.
+    // A linked `-tui` folder holds the user's files, not OrcaFleet's.
     const isLink = [path, ...(folder.endsWith('-tui') ? [folder] : [])].some(
       (entry) => resolveCanonicalPluginWritePath(entry) !== entry
     )

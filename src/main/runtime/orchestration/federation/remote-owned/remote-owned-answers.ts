@@ -128,7 +128,7 @@ export function errorData(error: unknown): Record<string, unknown> | undefined {
 export type ServerTerms = {
   server: string
   forward?: RemoteForwardKey
-  /** The link the call went under: the server's Run for it is this Orca's Run here. */
+  /** The link the call went under: the server's Run for it is this OrcaFleet's Run here. */
   link?: { peer_run_id: string | null; run_id: string }
   /** The error is a start this command never sent. */
   neverSent?: boolean

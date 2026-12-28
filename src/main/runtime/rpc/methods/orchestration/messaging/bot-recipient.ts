@@ -258,7 +258,7 @@ async function readOwnActingSender(
         dispatchId: creator.dispatchId
       }
     }
-    // The owner's own orchestration; a worker whose starter Orca can't name is no one's.
+    // The owner's own orchestration; a worker whose starter OrcaFleet can't name is no one's.
     const known = creator.sessionId !== null || creator.terminalCreated
     return {
       sessionId: null,

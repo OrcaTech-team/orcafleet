@@ -1,4 +1,4 @@
-// A bot's picture: one of Orca's mascots, an uploaded image kept in its home, or (from before mascots) an emoji.
+// A bot's picture: one of OrcaFleet's mascots, an uploaded image kept in its home, or (from before mascots) an emoji.
 import { readPngDimensions } from './file-preview/raster-image-dimensions'
 
 export type BotPictureRevision = { revision: number; epoch?: string }

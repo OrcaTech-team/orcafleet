@@ -379,7 +379,7 @@ export class ZcodeSubagentTracker {
     }
   }
 
-  /** Fold ZCode's `session/subagents` response into Orca's live/settled child-work evidence. */
+  /** Fold ZCode's `session/subagents` response into OrcaFleet's live/settled child-work evidence. */
   hydrateRoster(result: unknown, at: number): string[] {
     const rec = asRecord(result)
     if (!rec) {

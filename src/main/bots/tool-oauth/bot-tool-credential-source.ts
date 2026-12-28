@@ -1,5 +1,5 @@
 // What the relay asks for each call: the real address and headers for one bot credential, from saved
-// headers, a source Orca fills (a hub's key), or Orca's own sign-in, which it refreshes here.
+// headers, a source Orca fills (a hub's key), or OrcaFleet's own sign-in, which it refreshes here.
 import { createHash } from 'node:crypto'
 import { botToolCredentialsReader, type BotToolCredential } from '../tools/bot-tool-credentials'
 import { botToolUrlOf } from '../tools/bot-tools-path'

@@ -287,7 +287,7 @@ export function botMemorySourceLink(source: string): { text: string; url: string
   return linked ? { text: linked[1], url: linked[2] } : { text: source, url: null }
 }
 
-/** A fact's identity: its text without Orca's mark, spacing aside. */
+/** A fact's identity: its text without OrcaFleet's mark, spacing aside. */
 function factKey(text: string): string {
   return text.replace(/\s+/g, ' ').trim()
 }

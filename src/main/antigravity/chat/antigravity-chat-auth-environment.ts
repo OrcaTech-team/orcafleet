@@ -20,7 +20,7 @@ export async function antigravityChatAuthEnvironment(
   return auth.method === 'agent-platform' ? agentPlatformEnvironment(auth, env) : {}
 }
 
-/** The account type Orca's Chat saves, for a launch that reads it: Orca's server, and agy on the
+/** The account type Orca's Chat saves, for a launch that reads it: OrcaFleet's server, and agy on the
  *  home Orca owns for key chats; undefined for any other launch. Throws while a save
  *  is still landing or the saved value is malformed. */
 export function launchAntigravityChatAuth(

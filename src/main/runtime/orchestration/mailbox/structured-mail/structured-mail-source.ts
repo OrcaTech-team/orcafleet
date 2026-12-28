@@ -140,13 +140,13 @@ export function withConversationNotes(
           ? ''
           : bound.answersThere
             ? ` Your final message goes to ${bound.place} with the outcome.`
-            : ` This mail did not come from ${bound.place}, so your final message stays in Orca.`
+            : ` This mail did not come from ${bound.place}, so your final message stays in OrcaFleet.`
       }]`
     : !bound
       ? null
       : bound.answersThere
-        ? `[Orca: your final message and \`${cliCommand} bot reply\` (with any files) go to ${bound.place}.]`
-        : `[Orca: this mail did not come from ${bound.place}, so your final message stays in Orca.]`
+        ? `[OrcaFleet: your final message and \`${cliCommand} bot reply\` (with any files) go to ${bound.place}.]`
+        : `[OrcaFleet: this mail did not come from ${bound.place}, so your final message stays in OrcaFleet.]`
   const placed = [{ type: 'text' as const, text: place ? `${text}\n\n${place}` : text }]
   if (itemMail || bound?.answersThere) {
     return [placed]

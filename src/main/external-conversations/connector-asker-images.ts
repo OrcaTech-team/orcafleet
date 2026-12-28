@@ -130,7 +130,7 @@ export async function fetchAskerImages(
   }).catch(() => [])
 }
 
-/** Fetches a request's images through Orca Cloud, as the bot's own `read --download` would. */
+/** Fetches a request's images through OrcaFleet Cloud, as the bot's own `read --download` would. */
 export function connectorAskerImages(deps: {
   /** A read of one file on the request's message, answered with where to stream it from. */
   read: (

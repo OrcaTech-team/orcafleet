@@ -187,7 +187,7 @@ const APP_PALETTE_FALLBACKS: AppPalette = {
   primary: 'var(--primary)'
 }
 
-/** A plugin theme's preview colors minus ones Orca won't paint, which show the live theme's. */
+/** A plugin theme's preview colors minus ones OrcaFleet won't paint, which show the live theme's. */
 function paintableAppPalette(palette: AppPalette): AppPalette {
   const or = (key: keyof AppPalette): string =>
     paintableThemeColorOr(palette[key], APP_PALETTE_FALLBACKS[key])

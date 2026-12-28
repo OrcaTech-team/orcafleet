@@ -1,4 +1,4 @@
-// Linked accounts for a host's Orca account: this computer's, or a paired server's (`hostName`).
+// Linked accounts for a host's OrcaFleet account: this computer's, or a paired server's (`hostName`).
 import { toast } from 'sonner'
 import { Button } from '@/components/ui/button'
 import { SettingsGroup } from '@/components/settings/section-layout/SettingsGroup'
@@ -36,14 +36,14 @@ function linksErrorMessage(code: string, hostName: string | null): string {
   switch (code) {
     case 'signed_out':
       return hostName
-        ? translate('settings.linkedAccounts.signedOutOnHost', 'Sign {{host}} in to Orca again.', {
+        ? translate('settings.linkedAccounts.signedOutOnHost', 'Sign {{host}} in to OrcaFleet again.', {
             host: hostName
           })
-        : translate('settings.linkedAccounts.signedOut', 'Sign in to Orca again.')
+        : translate('settings.linkedAccounts.signedOut', 'Sign in to OrcaFleet again.')
     case 'cloud_unreachable':
       return translate(
         'settings.linkedAccounts.unreachable',
-        'Orca Cloud could not be reached. Check your connection and try again.'
+        'OrcaFleet Cloud could not be reached. Check your connection and try again.'
       )
     default:
       return translate('bots.errors.generic', 'Something went wrong. Try again.')

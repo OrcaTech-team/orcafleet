@@ -66,7 +66,7 @@ export function forgetBotToolSignIns(botId: string, name?: string): void {
 }
 
 /** Claude on a Windows host opens its own browser there, so its sign-in asked from another computer
- *  (a paired device or a teammate's Orca) is refused rather than opened on the host's screen. */
+ *  (a paired device or a teammate's OrcaFleet) is refused rather than opened on the host's screen. */
 function refuseHostBrowserSignIn(caller: RpcCallerIdentity | undefined): void {
   if (process.platform === 'win32' && caller?.kind === 'paired-device') {
     throw new Error('This tool signs in on the computer the agent runs on. Sign in to it there.')

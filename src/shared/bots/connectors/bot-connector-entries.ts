@@ -141,7 +141,7 @@ export function botToolAppEntryKey(name: string): string {
   return `app:${name}`
 }
 
-/** Saved values go through Orca's relay, so neither Orca nor its agent's CLI signs in. */
+/** Saved values go through Orca's relay, so neither OrcaFleet nor its agent's CLI signs in. */
 export function botToolAppSignsIn({
   tool,
   app

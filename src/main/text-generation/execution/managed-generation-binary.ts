@@ -16,7 +16,7 @@ import {
 import { resolveSourceControlAgentProgram } from './source-control-agent-launch'
 import type { LocalGenerationTarget } from '../source-control-text-generation-types'
 
-/** The user's own resolved executable, else Orca's installed copy; null keeps the planned command.
+/** The user's own resolved executable, else OrcaFleet's installed copy; null keeps the planned command.
  *  `useCwdForNative` must match the spawn's flag: a spawn that ignores the workspace cwd resolves
  *  relative PATH entries from Orca's cwd, never from checkout content. */
 export async function managedGenerationBinary(

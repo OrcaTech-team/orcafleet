@@ -1,4 +1,4 @@
-// The rows of a bot's Needs you group: Orca's asks (approvals, then the rest, in botNow's order), then
+// The rows of a bot's Needs you group: OrcaFleet's asks (approvals, then the rest, in botNow's order), then
 // the items the bot set to Needs you. Five rows, then Show N more or Show fewer; approvals never fold.
 // Rows leave as soon as their need clears where Orca reads it, and only focus that leaves with a row moves.
 import { memo, useContext, useLayoutEffect, useMemo, useState } from 'react'

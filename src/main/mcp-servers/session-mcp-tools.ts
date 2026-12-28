@@ -1,5 +1,5 @@
 // A session's MCP servers as its agent CLI gets them: a bot's own tools and the host list's servers.
-// A server with saved headers or Orca's own sign-in becomes Orca's relay address plus a token, so no
+// A server with saved headers or Orca's own sign-in becomes OrcaFleet's relay address plus a token, so no
 // saved value reaches the CLI's argv, env or config, and so does a command server Orca runs once for
 // every session. A bot's token also names the bot to the runtime.
 import { BotFailureError } from '../../shared/bots/core/bot-failure-copy'
@@ -58,7 +58,7 @@ export class SessionMcpTools {
     readonly commandEnv: Readonly<Record<string, string>>,
     /** Some server goes through the relay, so the CLI must reach loopback directly. */
     readonly relayed: boolean,
-    /** Which of `servers` came from the host's list, which the `/mcp` tray shows as Orca's. */
+    /** Which of `servers` came from the host's list, which the `/mcp` tray shows as OrcaFleet's. */
     readonly hostNames: ReadonlySet<string>,
     /**
      * The daemon start whose tool relay front the servers' address is: that start holds its token for

@@ -1,5 +1,5 @@
 // The desktop's reads of the GitHub routes; the cloud's side lands with them.
-// Every route acts as the caller's Orca account: confirm and set-default touch only that account's
+// Every route acts as the caller's OrcaFleet account: confirm and set-default touch only that account's
 // own link and default, and a link token is single use.
 import * as z from 'zod'
 import { lazyZodSchema } from './schema/lazy-zod-schema'

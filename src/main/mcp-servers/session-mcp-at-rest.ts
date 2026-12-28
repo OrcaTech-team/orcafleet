@@ -248,7 +248,7 @@ function orcaMetaByName(
 
 /**
  * Orca metadata (id, url, signsIn) for each host server `sessionId` got in `result`, so a running
- * chat's `/mcp` tray can offer Orca's Sign in flow directly on Orca-OAuth rows.
+ * chat's `/mcp` tray can offer OrcaFleet's Sign in flow directly on Orca-OAuth rows.
  */
 export async function readRunningOrcaMcpMeta(
   sessionId: string,

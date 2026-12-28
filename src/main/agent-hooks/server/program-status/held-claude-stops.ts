@@ -7,7 +7,7 @@ import type { EnrichedAgentHookEventPayload } from '../rows/status-row-types'
 import type { ProgramStatusFacetStore } from './facet-store'
 import { PaneTimers } from './pane-timers'
 
-/** Claude's turn ends once every Stop hook returned, and any of them can block the end. Orca's own hook
+/** Claude's turn ends once every Stop hook returned, and any of them can block the end. OrcaFleet's own hook
  *  can report first, so its Stop waits here until the program no longer reports `working`. */
 export class HeldClaudeStops {
   /** The delay only covers a final report that never arrives. */

@@ -1,4 +1,4 @@
-// A bot's memory history: one row per change to its MEMORY.md, kept by Orca outside the bot's home.
+// A bot's memory history: one row per change to its MEMORY.md, kept by OrcaFleet outside the bot's home.
 import * as z from 'zod'
 import { lazyZodSchema } from '../../schema/lazy-zod-schema'
 

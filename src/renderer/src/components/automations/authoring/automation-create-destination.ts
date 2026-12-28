@@ -56,7 +56,7 @@ export function automationCreateHostEligible(
   )
 }
 
-/** The entry that holds new automations for a host key: a managed SSH host's is its Orca server's. */
+/** The entry that holds new automations for a host key: a managed SSH host's is its OrcaFleet server's. */
 export function automationCreateHostFor(
   entries: readonly AutomationHostCatalogEntry[],
   stableKey: string | null | undefined

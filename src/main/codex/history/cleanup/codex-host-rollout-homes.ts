@@ -41,7 +41,7 @@ async function listAccountHomeCandidates(
   )
 }
 
-/** The candidates' homes Orca owns; one that can't be read throws, since its copy may be in use. */
+/** The candidates' homes OrcaFleet owns; one that can't be read throws, since its copy may be in use. */
 function ownedAccountHomes(candidates: readonly CodexAccountHomeCandidate[]): string[] {
   const homes: string[] = []
   for (const { accountsRoot, accountId } of candidates) {
@@ -105,7 +105,7 @@ export async function listHostCodexRolloutHomeSources(
 }
 
 /**
- * The host Codex homes Orca may delete rollouts from: the user's, Orca's shared home and each
+ * The host Codex homes Orca may delete rollouts from: the user's, OrcaFleet's shared home and each
  * account's, plus the import folder as a root no deletion may reach. A WSL distro keeps its own
  * homes, and reading them can boot it.
  */

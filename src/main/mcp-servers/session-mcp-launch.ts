@@ -29,7 +29,7 @@ export type HostLaunchedTools = {
   workspace: HostWorkspace
   /** Each resolved server's digest, by name (`mcpServersForLaunch`). */
   digests: Readonly<Record<string, string>>
-  /** The list's epoch read before it: Orca's own writes and sign-ins since then advance it. */
+  /** The list's epoch read before it: OrcaFleet's own writes and sign-ins since then advance it. */
   epoch: number
 }
 
@@ -179,7 +179,7 @@ export function sessionLaunchToolsOutdated(launched: SessionLaunchedTools): bool
  * Whether the bot's tools changed (reread, so edits made outside Orca count too), or a host-list
  * server this session got, or would get now, did. `delivered` is what the session's agent took of
  * the list at launch: a server it left out (its own of the name won) or an agent that takes none
- * makes an edit not this session's. The list is Orca's own file, so it's reread only after Orca
+ * makes an edit not this session's. The list is OrcaFleet's own file, so it's reread only after Orca
  * wrote or signed in to it; an edit that isn't this session's moves the recorded epoch on instead.
  */
 export async function sessionLaunchToolsChanged(

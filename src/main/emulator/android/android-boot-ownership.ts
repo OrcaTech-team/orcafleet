@@ -6,7 +6,7 @@ import { emuKillArgs } from './avd-manager'
 import type { EmulatorShutdownOptions } from '../backends/emulator-backend'
 import { listConfirmedAdbDevices, resolveRunningAvdNames } from './android-device-inventory'
 
-// A frozen emulator, possibly the user's, must not keep Orca's own from powering off.
+// A frozen emulator, possibly the user's, must not keep OrcaFleet's own from powering off.
 const NAME_QUERY_TIMEOUT_MS = 1_000
 // Quit waits on these, so a hung adb must not hold it until the quit deadline.
 const ADB_TIMEOUT_MS = 5_000

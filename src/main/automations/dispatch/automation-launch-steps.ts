@@ -14,7 +14,7 @@ import { STRUCTURED_AGENT_SESSION_START_WAIT_MS } from '../../native-chat/agent-
  *  margin for it to exit before the run gives up on it, even when its pipes or SSH channel hang. */
 export const PRECHECK_EXIT_MARGIN_MS = 15_000
 
-/** Opening an agent's terminal in an existing workspace, as long as Orca waits for a worker's
+/** Opening an agent's terminal in an existing workspace, as long as OrcaFleet waits for a worker's
  *  terminal to reopen after a restart. */
 export const TERMINAL_AGENT_START_LIMIT_MS = 90_000
 

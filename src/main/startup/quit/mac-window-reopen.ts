@@ -42,7 +42,7 @@ async function reopen(): Promise<void> {
   })
   const detail = translateMain(
     'installedBundleReplaced.reopen',
-    'Restart Orca to open a window. If you choose Later, Orca will keep running without a window.'
+    'Restart OrcaFleet to open a window. If you choose Later, OrcaFleet will keep running without a window.'
   )
   const { response } = await dialog.showMessageBox(installedBundleDialog(detail))
   if (response === 0 && canRestart()) {

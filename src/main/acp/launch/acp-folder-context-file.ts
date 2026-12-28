@@ -19,7 +19,7 @@ import { errnoCodeOrUnknown } from '../../../shared/errors/errno-code'
 import { realFolderUnderRoot } from '../../filesystem/real-folder-under-root'
 
 const header = (agentName: string) =>
-  `<!-- Orca writes this file for ${agentName} chats in this folder; edits are replaced. -->`
+  `<!-- OrcaFleet writes this file for ${agentName} chats in this folder; edits are replaced. -->`
 
 const BLOCK_START = '<!-- orca:begin -->'
 const BLOCK_END = '<!-- orca:end -->'
@@ -51,7 +51,7 @@ function userMode(mode: number): number | null {
   return process.platform === 'win32' || bits === PRIVATE_MODE || !(bits & 0o400) ? null : bits
 }
 
-/** Orca's own file is replaced whole; a file the user wrote keeps their text and gets Orca's block. */
+/** Orca's own file is replaced whole; a file the user wrote keeps their text and gets OrcaFleet's block. */
 function withOrcaText(file: ContextFile | null, rawText: string, agentName: string): string {
   const text = rawText.replace(/<!--\s*orca:(begin|end|restore)\b[^>]*-->/g, '')
   if (file === null || file.text.startsWith(header(agentName))) {
@@ -139,7 +139,7 @@ export async function removeFolderContextFile(
   )
 }
 
-/** Orca's own file goes whole (null). From a file the user wrote only Orca's block goes, with the
+/** Orca's own file goes whole (null). From a file the user wrote only OrcaFleet's block goes, with the
  *  line break after it and the one blank line Orca put before it, so the user's bytes stay; with no
  *  block only the mode may need putting back. Undefined when there is nothing to do. */
 function withoutOrcaText(

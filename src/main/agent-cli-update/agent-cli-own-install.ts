@@ -1,4 +1,4 @@
-// The user's own agent CLI on this host, as a new chat finds it; never Orca's copy.
+// The user's own agent CLI on this host, as a new chat finds it; never OrcaFleet's copy.
 
 import { access, realpath } from 'node:fs/promises'
 import { constants } from 'node:fs'

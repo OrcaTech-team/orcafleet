@@ -34,7 +34,7 @@ type KeychainItem = 'present' | 'absent' | 'locked'
 /** `unpublished`: a stranded login is still to publish, so look again. */
 type Outcome = 'published' | 'none' | 'unpublished'
 
-// Elsewhere agy's keyring writes don't race, and on a file-store host a slot's login is Orca's copy.
+// Elsewhere agy's keyring writes don't race, and on a file-store host a slot's login is OrcaFleet's copy.
 const strandsLoginsHere = async (env: NodeJS.ProcessEnv): Promise<boolean> =>
   process.platform === 'darwin' && !(await antigravityUsesFileStoreAsync(env))
 

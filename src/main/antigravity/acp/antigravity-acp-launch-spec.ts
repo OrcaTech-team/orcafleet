@@ -224,7 +224,7 @@ const ANTIGRAVITY_AGY_LAUNCH_SPEC = {
   resumePreference: 'resume',
   conversationBackend: AGY_CONVERSATION_BACKEND,
   launchGate: ANTIGRAVITY_LAUNCH_GATE,
-  // Saved accounts swap agy's one login, which Orca's homes share too, so the home can't tell them
+  // Saved accounts swap agy's one login, which OrcaFleet's homes share too, so the home can't tell them
   // apart; an Orca home on a key or gcloud runs on no saved account.
   launchAccount: {
     atLaunch: async () => {

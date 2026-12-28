@@ -353,7 +353,7 @@ export async function tagBotMemoryFile(
   return null
 }
 
-/** The host's record, with history in Orca's data folder. */
+/** The host's record, with history in OrcaFleet's data folder. */
 export function hostBotMemoryRecord(
   fs: Pick<BotHomeFilesystem, 'readText' | 'replaceText' | 'writeText'>
 ): BotMemoryRecord {

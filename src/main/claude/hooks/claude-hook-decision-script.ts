@@ -1,11 +1,11 @@
 import { CLAUDE_PRE_TOOL_USE_DECISION } from '../../agent-hooks/tool-events/agent-tool-plugin-hooks'
 import { CLAUDE_PERMISSION_REQUEST_DECISION } from '../../agent-hooks/server/claude/claude-permission-hook-hold'
 
-/** How long the POSIX script's PreToolUse curl waits for Orca's answer. */
+/** How long the POSIX script's PreToolUse curl waits for OrcaFleet's answer. */
 export const CLAUDE_PRE_TOOL_USE_ANSWER_WAIT_SECONDS = 8
 
 /**
- * Lets Claude Code's PreToolUse hook print Orca's answer (plugins' `agent.tool.before`), and its
+ * Lets Claude Code's PreToolUse hook print OrcaFleet's answer (plugins' `agent.tool.before`), and its
  * PermissionRequest hook print a coordinator's or person's answer, instead of a fixed `{}`. Every
  * other event still prints `{}` before it posts. The answer is printed only when it is a decision
  * for that same event; a timeout, an error or no answer prints `{}`, so Claude asks as usual.

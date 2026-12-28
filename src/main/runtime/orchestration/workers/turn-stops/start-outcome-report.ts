@@ -8,7 +8,7 @@ import {
 } from './worker-turn-stop-report'
 
 /** The one id Orca writes a start's outcome (it failed, or never became ready) under, wherever the
- *  worker runs: a paired Orca's import keeps it, so its Run home knows the report is Orca's own. */
+ *  worker runs: a paired Orca's import keeps it, so its Run home knows the report is OrcaFleet's own. */
 export function startOutcomeReportId(dispatchId: string): string {
   return stopReportId(dispatchId, 'start-outcome')
 }

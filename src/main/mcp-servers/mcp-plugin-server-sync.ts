@@ -37,7 +37,7 @@ function markKey(entry: HostEntry): string | null {
   return mark ? keyOf(mark.key, mark.server) : null
 }
 
-/** What the plugin decides: its address or command, never the list's name for it or Orca's sign-in. */
+/** What the plugin decides: its address or command, never the list's name for it or OrcaFleet's sign-in. */
 function definitionOf(server: BotToolServer): string {
   return JSON.stringify(
     'url' in server

@@ -145,7 +145,7 @@ export const CONTRAST_RULES = CONTRAST_RULE_DEFINITIONS.map((rule) => ({
   ...rule,
   dropped: rule.drop ?? [rule.surface, rule.text]
 }))
-// Why 2:1, not WCAG's 3:1: Orca's own light ring is 2.6:1; the goal is a ring that never vanishes.
+// Why 2:1, not WCAG's 3:1: OrcaFleet's own light ring is 2.6:1; the goal is a ring that never vanishes.
 export const RINGS: readonly (readonly [string, string])[] = [
   ['--ring', '--background'],
   ['--sidebar-ring', '--sidebar'],

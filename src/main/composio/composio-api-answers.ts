@@ -1,4 +1,4 @@
-// Composio's answers as Orca reads them: the shapes it checks, and how each becomes Orca's own type.
+// Composio's answers as OrcaFleet reads them: the shapes it checks, and how each becomes OrcaFleet's own type.
 import { z } from 'zod'
 import { lazyZodSchema } from '#shared/schema/lazy-zod-schema'
 import type {

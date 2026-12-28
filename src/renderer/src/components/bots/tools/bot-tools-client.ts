@@ -292,7 +292,7 @@ type BotToolSignInView = {
   outcome: string | undefined
   /** Why Orca's own last sign-in failed; undefined if it didn't. */
   failure: WindowSignInFailed | undefined
-  /** The computer the bot runs on, for "Update Orca on …". */
+  /** The computer the bot runs on, for "Update OrcaFleet on …". */
   hostName: string | null
 }
 

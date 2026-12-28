@@ -1,6 +1,6 @@
 // Orca's entries in an agent's own MCP file, edited as text so every other byte stays as written.
-// Grok's TOML holds them in one marker block per Orca; the other agents' JSON can't carry a marker,
-// so an entry there is Orca's only while it still holds exactly what Orca wrote (the ledger's copy).
+// Grok's TOML holds them in one marker block per OrcaFleet; the other agents' JSON can't carry a marker,
+// so an entry there is Orca's only while it still holds exactly what OrcaFleet wrote (the ledger's copy).
 import { isDeepStrictEqual } from 'node:util'
 import type { McpFileAgent } from '../../../shared/mcp-servers/mcp-servers'
 import {
@@ -60,7 +60,7 @@ export function mcpAgentFileServerNames(edit: McpAgentFileEdit, text: string): S
   )
 }
 
-/** The file's names that hold another Orca's bridge entry (one pinned to another data folder). */
+/** The file's names that hold another OrcaFleet's bridge entry (one pinned to another data folder). */
 export function otherOrcasServerNames(
   edit: McpAgentFileEdit,
   text: string,
@@ -213,7 +213,7 @@ export function hasIncompleteMcpAgentBlock(
   )
 }
 
-/** Whether the file already has a servers' table (Orca's TOML block never adds one). */
+/** Whether the file already has a servers' table (OrcaFleet's TOML block never adds one). */
 export function hasMcpServersTable(edit: McpAgentFileEdit, text: string): boolean {
   const parsed = parseAgentMcpConfigText(text, edit.format)
   return (

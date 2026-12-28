@@ -39,7 +39,7 @@ const HOST_RETRY_MS = 2_000
 
 export { useBotToolHostSignIn } from '@/lib/bots/settings/bot-tool-sign-in-state'
 
-/** The name of each bot host's computer as it last said it, for "Update Orca on …". */
+/** The name of each bot host's computer as it last said it, for "Update OrcaFleet on …". */
 const hostNames = new Map<ExecutionHostId, string>()
 export function botToolHostName(hostId: ExecutionHostId): string | null {
   return hostNames.get(hostId) ?? null

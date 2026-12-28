@@ -45,7 +45,7 @@ export type ChatMailPlace = { place: string; answersThere: boolean }
 /** A bot's home a conversation runs in: its own chat for a thread (`bot`), or the bot's Chat (`bot-chat`). */
 export type ExternalConversationBot = { kind: 'bot' | 'bot-chat'; botId: string }
 
-/** Who began a chat's turn: its conversation, or someone in Orca (typing, other chats' mail, automations). */
+/** Who began a chat's turn: its conversation, or someone in OrcaFleet (typing, other chats' mail, automations). */
 export type ExternalConversationTurnSource = 'conversation' | 'orca'
 
 export type ExternalConversationOpener = {
@@ -108,7 +108,7 @@ export type ExternalConversationLink = {
   adoptedTurn?: { itemId: string; at: number }
   /** Who began the conversation, as its first delivery said; absent on links an older Orca wrote. */
   opener?: ExternalConversationOpener
-  /** Slack only: whether the owner's Orca-typed messages, and the bot's replies to them, post to the
+  /** Slack only: whether the owner's OrcaFleet-typed messages, and the bot's replies to them, post to the
    *  thread too. Absent is off, as on chats from before it. */
   mirror?: boolean
   /** Why the thread takes no more posts, from Slack's answer to the last one. */

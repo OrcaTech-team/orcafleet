@@ -12,7 +12,7 @@ import { NATIVE_CHAT_SCRATCH_DIR_ENV } from '../native-chat/conversation-files/n
 import { buildHermesSessionEnvPythonSnippet } from './hermes-managed-plugin-session-env'
 
 export const HERMES_PLUGIN_NAME = 'orca-status'
-export const HERMES_PLUGIN_MARKER = 'Managed by Orca. Do not edit; changes may be overwritten.'
+export const HERMES_PLUGIN_MARKER = 'Managed by OrcaFleet. Do not edit; changes may be overwritten.'
 
 const HERMES_EVENTS = [
   'on_session_start',
@@ -36,7 +36,7 @@ export const HERMES_SESSION_ENV_NAMES: readonly string[] = [
   NATIVE_CHAT_SCRATCH_DIR_ENV
 ]
 
-/** Where, under the profile's home, Orca writes each chat's tool environment, named
+/** Where, under the profile's home, OrcaFleet writes each chat's tool environment, named
  *  `<session id>.json`: outside the plugin, so removing the plugin never strips a running chat. */
 export const HERMES_SESSION_ENV_DIR = SHARED_TOOL_PROCESS_SESSION_FILES[0].dir
 /** The Hermes session ids Orca writes and the plugin reads as file names. */
@@ -47,8 +47,8 @@ export function getPluginManifest(): string {
     `# ${HERMES_PLUGIN_MARKER}`,
     `name: ${HERMES_PLUGIN_NAME}`,
     'version: 1.0.0',
-    'description: "Reports Hermes Agent lifecycle events to Orca and runs each Orca chat\'s tools as that chat."',
-    'author: "Orca"',
+    'description: "Reports Hermes Agent lifecycle events to OrcaFleet and runs each OrcaFleet chat\'s tools as that chat."',
+    'author: "OrcaFleet"',
     'kind: standalone',
     'provides_hooks:',
     ...HERMES_EVENTS.map((event) => `  - ${event}`),
@@ -230,7 +230,7 @@ def _post_to_orca(payload: dict[str, Any]) -> None:
         method="POST",
         headers={
             "Content-Type": "application/json",
-            "X-Orca-Agent-Hook-Token": token,
+            "X-OrcaFleet-Agent-Hook-Token": token,
         },
     )
     try:

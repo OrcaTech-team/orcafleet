@@ -1,4 +1,4 @@
-// Pi's terminal: an extension Orca loads with it registers the host list's servers for that run.
+// Pi's terminal: an extension OrcaFleet loads with it registers the host list's servers for that run.
 import { mkdir, readFile } from 'node:fs/promises'
 import { homedir } from 'node:os'
 import { join } from 'node:path'
@@ -76,7 +76,7 @@ export const pi: TerminalMcpAdapter = {
       launch,
       executable,
       { version: PI_REGISTERS_MCP_SERVERS_VERSION },
-      `Update Pi${launch.wsl ? ' in WSL' : ''} to ${PI_REGISTERS_MCP_SERVERS_VERSION} or later to use Orca’s servers in its terminal`
+      `Update Pi${launch.wsl ? ' in WSL' : ''} to ${PI_REGISTERS_MCP_SERVERS_VERSION} or later to use OrcaFleet’s servers in its terminal`
     )
     if (refused && !refused.delivered && refused.agentWide) {
       return refused

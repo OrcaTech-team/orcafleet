@@ -455,11 +455,11 @@ export type AcpDialect = AcpDialectBase & {
   builtinCommands?(
     initialized: InitializeResponse
   ): (command: AvailableCommand, reported: readonly AvailableCommand[]) => boolean
-  /** This agent's fast parameter, mapped to Orca's fast mode toggle. */
+  /** This agent's fast parameter, mapped to OrcaFleet's fast mode toggle. */
   fastConfigId?: string
   /** This agent's on/off thinking parameter, written only for a CLI model id that names it. */
   thinkingConfigId?: string
-  /** This agent's mode values, mapped to Orca's Build/Plan interaction mode. */
+  /** This agent's mode values, mapped to OrcaFleet's Build/Plan interaction mode. */
   interactionModes?: Readonly<Record<AgentSessionInteractionMode, string> & { useSetMode?: true }>
   /** Translate ACP `plan`, `plan_update` and `plan_removed` into structured task lists. */
   structuredPlanTasks?: true

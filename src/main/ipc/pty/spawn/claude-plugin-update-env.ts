@@ -29,7 +29,7 @@ export async function keepClaudePluginUpdates(
   projectEnv: Readonly<Record<string, string>>,
   shell: AgentStartupShell
 ): Promise<void> {
-  // The saved launch config holds the user's own variables, never Orca's updater override.
+  // The saved launch config holds the user's own variables, never OrcaFleet's updater override.
   const userEnv = input.args.launchConfig?.agentEnv
   if (
     env?.DISABLE_AUTOUPDATER !== '1' ||

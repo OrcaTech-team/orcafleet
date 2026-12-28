@@ -206,7 +206,7 @@ export function leaveLines(deps: LeaveLinesDeps): LeaveLines {
       // Its answer goes first: the reply that carries it (looked up first, and a lookup that fails
       // is tried again), then the end that carries it or the end an owner's failed post holds, read
       // after that lookup so one that arrived meanwhile counts. Its acceptance wakes this; the waits
-      // cover a route that doesn't (Orca's /replies).
+      // cover a route that doesn't (OrcaFleet's /replies).
       const answering =
         owed(link, turnId) &&
         (await Promise.resolve(deps.answerPending?.(link, turnId)).then(

@@ -105,7 +105,7 @@ async function settleCopiedSlot(
 }
 
 /** Keeps an Orca home holding a private copy of agy's own login files for a Google method, and none
- *  for a key or gcloud, which mustn't find one, nor once agy has no login (signed out). Orca's
+ *  for a key or gcloud, which mustn't find one, nor once agy has no login (signed out). OrcaFleet's
  *  server never wrote these files, so whatever is there is Orca's copy. False when the home may not
  *  hold agy's current login; 'pending' when a switch or a stale copy must block the launch. */
 export function copyAgyLoginIntoOrcaHome(

@@ -74,7 +74,7 @@ export const BotToolServerSchema = lazyZodSchema(() =>
           Text.refine((value) => !/[\r\n]/.test(value))
         )
         .optional(),
-      /** Its headers, kept by the host outside the bot's folder; the agent reaches it through Orca's relay. */
+      /** Its headers, kept by the host outside the bot's folder; the agent reaches it through OrcaFleet's relay. */
       credential: z
         .string()
         .regex(/^[A-Za-z0-9_-]{8,64}$/)
@@ -177,7 +177,7 @@ export function botToolProblemOwnWords(problem: BotToolProblem | undefined): boo
   return problem?.reason === 'lost-login'
 }
 
-/** A problem's text: Orca's own words for a cause it knows, else the host's (CLI or server output). */
+/** A problem's text: OrcaFleet's own words for a cause it knows, else the host's (CLI or server output). */
 export function botToolProblemText(
   problem: BotToolProblem | undefined,
   t: CopyTranslate = englishTranslate

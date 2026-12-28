@@ -173,7 +173,7 @@ export async function readMcpHostList(
   }
 }
 
-/** The user's consent, or its withdrawal, for Orca to keep its servers in `agent`'s own MCP file. */
+/** The user's consent, or its withdrawal, for OrcaFleet to keep its servers in `agent`'s own MCP file. */
 export async function setMcpAgentFileAllowed(
   agent: McpFileAgent,
   allowed: boolean,
@@ -336,7 +336,7 @@ export function setMcpServerSharedProcess(
       if ('url' in entry.server) {
         throw new McpServersError(
           'mcp_server_not_command',
-          'Only a server Orca starts with a command can share one process.'
+          'Only a server OrcaFleet starts with a command can share one process.'
         )
       }
       return settingsOf(entry.extras).sharedProcess === enabled

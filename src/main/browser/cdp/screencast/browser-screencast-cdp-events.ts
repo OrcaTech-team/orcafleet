@@ -28,7 +28,7 @@ type BrowserScreencastPageEventHandlerDeps = {
   isStopping: () => boolean
   /** Every lane's: static pages may finish navigation without emitting a live frame. */
   scheduleNavigationFrameCapture: () => void
-  /** The page's dialog Orca still holds; a CDP close can be a second frame's turned-away one. */
+  /** The page's dialog OrcaFleet still holds; a CDP close can be a second frame's turned-away one. */
   openDialog: () => BrowserJavaScriptDialogPrompt | null
 }
 

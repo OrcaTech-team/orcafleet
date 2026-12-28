@@ -1,6 +1,6 @@
 import { getStructuredAgentSessionHost } from '../../../../native-chat/agent-session-wire/host/structured-agent-session-registry'
 
-/** A chat worker's usage-limit stop as Orca's automatic continue sees it. */
+/** A chat worker's usage-limit stop as OrcaFleet's automatic continue sees it. */
 export type ChatWorkerUsageLimit = {
   /** Orca still continues the chat by itself. */
   continues: boolean

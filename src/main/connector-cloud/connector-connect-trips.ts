@@ -13,7 +13,7 @@ import {
   type KeepConnectLogin
 } from './connector-connect'
 
-/** A trip's end: the linked account, or null when it ends at "Open Orca" and its deep link redeems. */
+/** A trip's end: the linked account, or null when it ends at "Open OrcaFleet" and its deep link redeems. */
 export type ConnectorTripResult = BotSlackResult<ConnectorConnectRedeem | null>
 
 export type ConnectorTripWait =

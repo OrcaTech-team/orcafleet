@@ -17,7 +17,7 @@ export const BROWSER_EXTENSION_API_ACTIVE_TABS_URL = `${BROWSER_EXTENSION_API_SC
 
 // Files Orca writes into its own copy of an extension. Chromium reserves names starting with "_".
 export const BROWSER_EXTENSION_WORKER_SHIM_FILE = 'orca-extension-api.js'
-/** A classic worker's own script, moved beside its declared path, which Orca's wrapper takes. */
+/** A classic worker's own script, moved beside its declared path, which OrcaFleet's wrapper takes. */
 export const BROWSER_EXTENSION_ORIGINAL_WORKER_FILE = 'orca-original-worker.js'
 /** Older builds' worker wrapper, left in the folders they prepared; this build never loads it. */
 export const BROWSER_EXTENSION_LEGACY_WORKER_WRAPPER_FILE = 'orca-background.js'

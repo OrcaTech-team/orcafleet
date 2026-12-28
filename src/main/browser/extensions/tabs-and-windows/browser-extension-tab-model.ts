@@ -266,7 +266,7 @@ export function describeBrowserExtensionTab(
   }
 }
 
-/** Keeps Electron's native fields (url/title gated by its own permission check) and adds Orca's. */
+/** Keeps Electron's native fields (url/title gated by its own permission check) and adds OrcaFleet's. */
 export function mergeNativeTab(
   nativeTab: Record<string, unknown>,
   entry: BrowserExtensionTabEntry

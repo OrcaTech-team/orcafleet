@@ -132,7 +132,7 @@ export function slackOrcaShown(
     : step
 }
 
-/** A refusal's reason that is Orca's own limit on bots it adds; connecting only this one still works. */
+/** A refusal's reason that is OrcaFleet's own limit on bots it adds; connecting only this one still works. */
 export function slackOrcaLimit(reason: string | undefined): boolean {
   return reason === 'too_many_new_bots' || reason === 'too_many_bots'
 }

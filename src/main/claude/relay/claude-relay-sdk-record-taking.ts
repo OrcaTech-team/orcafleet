@@ -89,7 +89,7 @@ function stringField(raw: string | undefined): string | null {
 }
 
 /**
- * The SDK reads a relayed agent's lines as they come and queues their messages while Orca's reader
+ * The SDK reads a relayed agent's lines as they come and queues their messages while OrcaFleet's reader
  * waits, so acks follow the messages Orca handled. A line the SDK keeps to itself
  * counts once every line before it does, so an idle chat's answers can't pile up; a line whose id
  * can't be read counts once a later message is handled.

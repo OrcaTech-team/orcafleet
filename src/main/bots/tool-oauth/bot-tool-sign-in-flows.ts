@@ -188,7 +188,7 @@ export const endedBy = (signal: AbortSignal): BotToolSignInFailure =>
 /**
  * Serves `flow`'s return on this host's 127.0.0.1 and begins its attempt for that address; answers
  * once the page is ready to open. The listener holds its page until `finish` settles, closes at the
- * deadline or when the flow ends, and never reserves its port as Orca's, so a page Orca's browser
+ * deadline or when the flow ends, and never reserves its port as Orca's, so a page OrcaFleet's browser
  * routes to this host from another device reaches it. Throws `BotToolSignInError`.
  */
 export async function serveFlowSignIn(
@@ -219,7 +219,7 @@ export async function serveFlowSignIn(
             kind: 'stray',
             message: translate(
               'auth.callback.nothingToFinish',
-              'Nothing to finish here. Return to Orca.'
+              'Nothing to finish here. Return to OrcaFleet.'
             )
           }
     },

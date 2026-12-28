@@ -15,7 +15,7 @@ type ReadsRuntime = Pick<
 >
 
 /**
- * A remote worker's server as this Orca names it. `asOf` is when this Orca recorded the server's
+ * A remote worker's server as this OrcaFleet names it. `asOf` is when this OrcaFleet recorded the server's
  * latest state for the worker; `repaired` means the pairing was re-made since, so the server no
  * longer reports this worker here.
  */
@@ -72,7 +72,7 @@ export async function remoteWorkerShow(runtime: ReadsRuntime, record: RemoteDisp
   const reachable = heard?.unreachableSince ? false : heard?.answeredAt ? true : undefined
   const closedBecause = link?.state === 'closed' ? link.last_error : null
   const owedStop = record.stop_owed
-    ? ` A stop is owed; this Orca sends it when ${server.name} answers.`
+    ? ` A stop is owed; this OrcaFleet sends it when ${server.name} answers.`
     : ''
   return {
     dispatch: {

@@ -176,7 +176,7 @@ function DeleteWorktreeFailureToastBody({
               onRemoveFromOrca()
             }}
           >
-            {t('auto.components.sidebar.ForgetSshWorkspaceDialog.forget', 'Remove from Orca')}
+            {t('auto.components.sidebar.ForgetSshWorkspaceDialog.forget', 'Remove from OrcaFleet')}
           </Button>
         ) : null}
         {canWaiveArchiveHook ? (

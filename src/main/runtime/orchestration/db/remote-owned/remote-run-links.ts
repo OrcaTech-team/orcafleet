@@ -31,7 +31,7 @@ export type RemoteRunLinkRow = {
   created_at: string
 }
 
-/** The pairing a link was made under: the server's host key, this Orca's credential there, and the revision at the time the link was opened, stored but not compared. */
+/** The pairing a link was made under: the server's host key, this OrcaFleet's credential there, and the revision at the time the link was opened, stored but not compared. */
 export type RemoteServerPin = Pick<
   RemoteRunLinkRow,
   'environment_id' | 'peer_fingerprint' | 'home_fingerprint' | 'pairing_revision'

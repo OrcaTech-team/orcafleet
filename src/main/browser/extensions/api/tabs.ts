@@ -240,7 +240,7 @@ export function registerTabsNamespace(): void {
           }
         }
       ),
-      // Why main-side: Electron's native update navigates without Orca's URL rules.
+      // Why main-side: Electron's native update navigates without OrcaFleet's URL rules.
       update: defineBrowserExtensionMethod(
         z.union([
           z.tuple([updatePropertiesSchema]),

@@ -69,7 +69,7 @@ function needsCleanStart(profileId: string, extensionId: string): boolean {
  */
 export function beginIdleUnload(profileId: string, sess: Electron.Session): void {
   idleUnloadedProfileIds.add(profileId)
-  // Why Electron's list: Orca's own worker handles can miss a stop and look running.
+  // Why Electron's list: OrcaFleet's own worker handles can miss a stop and look running.
   const runningScopes = new Set(
     Object.values(sess.serviceWorkers.getAllRunning()).map((worker) => worker.scope)
   )

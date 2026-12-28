@@ -24,9 +24,9 @@ export type BotHostEntry = {
   // Until the first full read, an empty list says nothing about whether the host has a bot. A list kept
   // from an earlier launch shows, but only this session's read says a bot missing from it is gone.
   listed: 'pending' | 'kept' | 'read' | 'failed'
-  // Whether the host's Orca Cloud binds an event's run to its thread, from the last full read.
+  // Whether the host's OrcaFleet Cloud binds an event's run to its thread, from the last full read.
   threadReplies: boolean
-  // Whether the host's Orca Cloud takes webhooks; undefined from an older host, which doesn't say.
+  // Whether the host's OrcaFleet Cloud takes webhooks; undefined from an older host, which doesn't say.
   webhooks: boolean | undefined
   // Whether Orca Cloud refused the host's sign-in, so nothing reaches its bots until it signs in again.
   connectorNeedsSignIn: boolean

@@ -70,7 +70,7 @@ export function ghSignedOutGap(server: string | null): string {
 }
 export const GH_MISSING = 'Install the GitHub CLI (gh) on this computer, then run `gh auth login`.'
 export const GH_UNREAD =
-  "Orca couldn't read gh's sign-in on this computer; `gh auth status` shows it."
+  "OrcaFleet couldn't read gh's sign-in on this computer; `gh auth status` shows it."
 export const LINEAR_NO_KEY =
   'Connect Linear to your bot, or add a Linear API key in Settings › Integrations.'
 
@@ -79,7 +79,7 @@ export const LINEAR_NO_KEY =
 // googleApp: whether this computer has a Google app (client) to sign in with.
 // googleDefault: this computer's default as the host reads it: an account, none, or unreadable.
 // gh: absent when gh's sign-in couldn't be read (a timeout, a locked keyring), so it isn't called signed out.
-// server: this host's name when it is a headless Orca server; null on a computer with Orca's window.
+// server: this host's name when it is a headless OrcaFleet server; null on a computer with OrcaFleet's window.
 export type LocalChatConnectorState = {
   source: 'lark' | 'telegram' | 'imessage'
   tool: string
@@ -173,7 +173,7 @@ function googleService(
 
 const SLACK_NO_APP = 'Run `orca bot connectors --offer slack` to show your owner a Connect card.'
 const SLACK_NOT_INSTALLED =
-  "Your Slack app isn't installed. Ask your owner to finish its setup, or remove it, under Slack on your page in Orca."
+  "Your Slack app isn't installed. Ask your owner to finish its setup, or remove it, under Slack on your page in OrcaFleet."
 
 export type CloudSourceVerb = { status: string; reason?: string }
 
@@ -282,7 +282,7 @@ function serviceLines(service: BotConnectorService, botName: string): string[] {
     service.source !== 'github' && service.source !== 'linear'
       ? null
       : service.wakes
-        ? `  Connected: Orca wakes ${botName} on @mentions and watched events here.`
+        ? `  Connected: OrcaFleet wakes ${botName} on @mentions and watched events here.`
         : `  Not connected for wakes: \`orca bot connectors --offer ${service.source}\` to be @mentioned or to watch.`
   return [
     `${name}: \`${service.tool}\`, ${as}. ${state}`,

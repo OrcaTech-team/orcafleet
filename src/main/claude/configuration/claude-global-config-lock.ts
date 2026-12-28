@@ -46,7 +46,7 @@ export async function underClaudeConfigLock<T>(
 }
 
 /**
- * Runs `edit` (read through publish) under Claude's lock and Orca's queue for the file, for writers
+ * Runs `edit` (read through publish) under Claude's lock and OrcaFleet's queue for the file, for writers
  * that splice the text instead of rewriting the whole object.
  */
 export function withClaudeGlobalConfigLock<T>(

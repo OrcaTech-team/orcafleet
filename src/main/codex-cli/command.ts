@@ -68,7 +68,7 @@ export async function resolveGuestNativeAgentCommandAsync(
   )
 }
 
-/** The user's own install wins; Orca's copy serves hosts that have none (and precedes desktop-app fallbacks). */
+/** The user's own install wins; OrcaFleet's copy serves hosts that have none (and precedes desktop-app fallbacks). */
 function orUseManagedCopy(
   agent: ManagedAgentCliId,
   resolved: string,

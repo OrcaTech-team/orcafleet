@@ -36,7 +36,7 @@ import { openedKey, openedSlackPages, type OpenedSlackPage } from './slack-opene
 export function useBotSlackSetup(
   bot: Bot,
   teamId: string | undefined,
-  /** Slack's page opened in Orca's browser, behind the dialog. */
+  /** Slack's page opened in OrcaFleet's browser, behind the dialog. */
   onStepAside?: () => void,
   returningToTokenForm = false
 ) {

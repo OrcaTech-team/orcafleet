@@ -52,7 +52,7 @@ export type BrowserDownloadRequestedEvent = {
   totalBytes: number | null
   mimeType: string | null
   savePath: string
-  /** Set when a feature in Orca took the download (e.g. "Google setup in Orca"): shown as where it
+  /** Set when a feature in Orca took the download (e.g. "Google setup in OrcaFleet"): shown as where it
    *  went instead of savePath, a private file the feature deletes, so there is nothing to open or copy. */
   claimLabel?: string
   status: 'downloading'

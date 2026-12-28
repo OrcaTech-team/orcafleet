@@ -78,7 +78,7 @@ export function followProviderReturn({
     fastUntil = now() + RETURNED_FOR_MS
     check()
   }
-  // The window's focus misses going back to a chat beside Orca's browser.
+  // The window's focus misses going back to a chat beside OrcaFleet's browser.
   const onFocusIn = (event: FocusEvent): void => {
     if (event.target instanceof Element && event.target.closest('[data-native-chat-root]')) {
       returned()

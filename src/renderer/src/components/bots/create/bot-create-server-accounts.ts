@@ -9,7 +9,7 @@ import type { OrcaAccountServerStatus } from '../../../../../shared/orca-account
 
 const NO_ACCOUNTS: ReadonlyMap<string, string | null> = new Map()
 
-/** Each paired server's Orca account by environment id, read once per open; null when signed out or it can't say. */
+/** Each paired server's OrcaFleet account by environment id, read once per open; null when signed out or it can't say. */
 export function useServerAccounts(
   environmentIds: readonly string[],
   open: boolean

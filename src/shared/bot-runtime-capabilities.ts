@@ -120,11 +120,11 @@ export const BOTS_SLACK_POST_AS_RUNTIME_CAPABILITY = 'bots.slack-post-as.v1' as 
 // an older host refuses those calls, so the phone only lists and removes who is already there.
 export const BOTS_CHAT_APP_PEOPLE_RUNTIME_CAPABILITY = 'bots.chat-app-people.v1' as const
 
-// Host lets a phone run Google's sign-in (google.signIn.start/wait/cancel), its page in Orca's browser there;
+// Host lets a phone run Google's sign-in (google.signIn.start/wait/cancel), its page in OrcaFleet's browser there;
 // an older host refuses those calls, so the phone hands that step to the computer.
 export const BOTS_GOOGLE_PHONE_SIGN_IN_RUNTIME_CAPABILITY = 'bots.google-phone-sign-in.v1' as const
 
-// Host lets a teammate's Orca that advertises it work in a shared agent's workspaces (its home and its
+// Host lets a teammate's OrcaFleet that advertises it work in a shared agent's workspaces (its home and its
 // workers' worktrees), each list scoped to them; an older host, or a teammate's older Orca, keeps chats and files.
 export const BOTS_SHARE_WORKSPACES_CAPABILITY = 'bots.share-workspaces.v1' as const
 
@@ -149,7 +149,7 @@ export const BOTS_SHARE_CONNECTION_SET_CAPABILITY = 'bots.share-connection-set.v
 export const BOTS_SHARE_PAIRED_OWNER_VIEWS_CAPABILITY = 'bots.share-paired-owner-views.v1' as const
 
 // Host lets a phone finish a sign-in in its own browser when nothing can show the page: Linear's and GitHub's
-// trip ends at "Open Orca" (bots.connect.start `returnTo`), and Google's address is pasted (google.finishSignIn).
+// trip ends at "Open OrcaFleet" (bots.connect.start `returnTo`), and Google's address is pasted (google.finishSignIn).
 export const CONNECTOR_SIGN_IN_ON_PHONE_RUNTIME_CAPABILITY =
   'connectors.sign-in-on-phone.v1' as const
 

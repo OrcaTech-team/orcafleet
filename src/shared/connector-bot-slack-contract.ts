@@ -71,7 +71,7 @@ export type ConnectorBotSlackViaOrcaResponse = z.infer<typeof ConnectorBotSlackV
 /** offer: say whether an admin has to approve the bot. send: ask them now, too. */
 export type SlackAdminRequest = 'offer' | 'send'
 
-// A paired computer's one-time code that lets another signed-in Orca account create its bot's app.
+// A paired computer's one-time code that lets another signed-in OrcaFleet account create its bot's app.
 export const ConnectorBotSlackHandOffResponse = lazyZodSchema(() =>
   z.object({
     code: z.string().min(1),

@@ -27,7 +27,7 @@ export function BotLinearSetupDialog({
   const on = useReadOnOpen(open, () =>
     botLinearWorkspaces(bot).some((entry) => entry.workspaceId === workspaceId)
   )
-  // An "Open Orca" return lands here instead of sending the owner to Settings.
+  // An "Open OrcaFleet" return lands here instead of sending the owner to Settings.
   useConnectorSetupOpen('linear', open)
   const setOpen = (next: boolean): void => {
     // Closing stops listening for a trip still in the browser.
@@ -39,7 +39,7 @@ export function BotLinearSetupDialog({
   const title = on
     ? t('bots.linear.setup.titleOn', '{{name}} in Linear', { name: bot.name })
     : t('bots.linear.setup.title', 'Add {{name}} to Linear', { name: bot.name })
-  // Away while Linear's page is in Orca's browser; the flow comes back once the sign-in ends.
+  // Away while Linear's page is in OrcaFleet's browser; the flow comes back once the sign-in ends.
   const waiting = useConnectorConnect(bot.hostId, 'linear').status === 'waiting'
   const aside = useSetupStepAside()
   return (

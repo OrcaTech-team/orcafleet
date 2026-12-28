@@ -97,9 +97,9 @@ export function legacySessionHold(
     }
     throw new JournalLegacyRetentionError('an original chat is not in this store yet')
   }
-  // The reconcile hasn't read what an older Orca wrote since; the next launch's pass will.
+  // The reconcile hasn't read what an older OrcaFleet wrote since; the next launch's pass will.
   if (shown !== revision) {
-    throw new JournalLegacyRetentionError('older Orca writes to a chat are not absorbed yet')
+    throw new JournalLegacyRetentionError('older OrcaFleet writes to a chat are not absorbed yet')
   }
   // A chat not converted yet takes its queue from the original as it is now when it converts.
   return {

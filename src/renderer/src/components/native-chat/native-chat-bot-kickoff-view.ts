@@ -1,4 +1,4 @@
-// A new bot's Chat from Orca's kickoff: its first screen, Stop's hold, and sends on the owner's behalf.
+// A new bot's Chat from OrcaFleet's kickoff: its first screen, Stop's hold, and sends on the owner's behalf.
 import { createContext, useLayoutEffect, useMemo, useRef } from 'react'
 import type { Bot } from '../../../../shared/bot-types'
 import type { NativeChatMessage } from '../../../../shared/native-chat/native-chat-types'

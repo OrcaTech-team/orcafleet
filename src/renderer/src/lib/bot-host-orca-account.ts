@@ -1,5 +1,5 @@
 // Each bot host's own Orca sign-in as that host reports it (`orcaAccount.*`), and the one
-// "Sign <server> in to Orca" per host: the host starts an approve-in-browser sign-in, this window
+// "Sign <server> in to OrcaFleet" per host: the host starts an approve-in-browser sign-in, this window
 // opens its page where that host's own pages open, and the host finishes on its own.
 import { useEffect, useSyncExternalStore } from 'react'
 import { isPairedWebClientWindow } from '@/app-shell/chrome/desktop-window-chrome'
@@ -167,7 +167,7 @@ export function useBotHostOrcaAccountSettled(hostId: ExecutionHostId): boolean {
   return useSyncExternalStore(listeners.subscribe, () => hosts.get(hostId)?.settled ?? false)
 }
 
-/** Whether the host runs as this window's own Orca account; this app's own bots always do. */
+/** Whether the host runs as this window's own OrcaFleet account; this app's own bots always do. */
 export function useBotHostOnOwnAccount(hostId: ExecutionHostId): boolean {
   const account = useBotHostOrcaAccount(hostId)
   const ownEmail = useAppStoreKey(
@@ -229,7 +229,7 @@ function setSignIn(hostId: ExecutionHostId, view: BotHostSignInView): void {
 }
 
 /**
- * "Sign <server> in to Orca" / "Sign <server> in again": any account; Orca Cloud's page warns
+ * "Sign <server> in to OrcaFleet" / "Sign <server> in again": any account; Orca Cloud's page warns
  * before it moves the host to another one. `bot` lends its workspace for the host's page.
  * A host that is still signed in locally is re-authenticated with switch. A plain start is
  * refused while one is signed in.

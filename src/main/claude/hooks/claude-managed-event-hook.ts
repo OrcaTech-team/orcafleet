@@ -12,7 +12,7 @@ import {
 } from './hook-settings'
 import { CLAUDE_PRE_TOOL_USE_ANSWER_WAIT_SECONDS } from './claude-hook-decision-script'
 
-// Why 130 s: a worker's request waits up to Orca's 122 s hold, past Claude's own 2:00 auto-block.
+// Why 130 s: a worker's request waits up to OrcaFleet's 122 s hold, past Claude's own 2:00 auto-block.
 const CLAUDE_PERMISSION_HOOK_TIMEOUT_SECONDS = 130
 // Why 30 s: past the script's wait for Orca, a loaded host needs the rest to start and spool.
 const CLAUDE_PRE_TOOL_USE_HOOK_TIMEOUT_SECONDS = CLAUDE_PRE_TOOL_USE_ANSWER_WAIT_SECONDS + 22

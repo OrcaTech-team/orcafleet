@@ -56,23 +56,23 @@ function wslProjectsNeedAppLine(
     ? {
         text: t(
           'auto.components.settings.serverList.wslProjectsMoved',
-          'Some WSL projects open only in its Orca app'
+          'Some WSL projects open only in its OrcaFleet app'
         ),
         destructive: false,
         help: t(
           'auto.components.settings.serverList.wslProjectsMovedHelp',
-          'The Orca app on that computer moved some projects to a WSL host, and orca serve can’t open them. Stop orca serve there and open the Orca app to use them.'
+          'The OrcaFleet app on that computer moved some projects to a WSL host, and orca serve can’t open them. Stop orca serve there and open the OrcaFleet app to use them.'
         )
       }
     : {
         text: t(
           'auto.components.settings.serverList.wslProjectsNeedApp',
-          'Its WSL projects need the Orca app'
+          'Its WSL projects need the OrcaFleet app'
         ),
         destructive: false,
         help: t(
           'auto.components.settings.serverList.wslProjectsNeedAppHelp',
-          'This server has projects inside a WSL distro. WSL hosts run only in the Orca app, so for these projects use the Orca app on that computer as the server instead of orca serve.'
+          'This server has projects inside a WSL distro. WSL hosts run only in the OrcaFleet app, so for these projects use the OrcaFleet app on that computer as the server instead of orca serve.'
         )
       }
 }
@@ -161,7 +161,7 @@ export function getRuntimeServerProblemLine(
     !isOldOrcadManualUpdate(remoteUpdate)
   ) {
     return {
-      text: t('auto.components.settings.serverList.manualUpdate', 'Update Orca on the server host'),
+      text: t('auto.components.settings.serverList.manualUpdate', 'Update OrcaFleet on the server host'),
       destructive: false
     }
   }

@@ -97,7 +97,7 @@ export async function deliverPeerMailToBot(
         carriedAskers: readPeerMailAskers(params.askers ?? []),
         ...(teammate ? { teammate: { accountId: teammate.accountId } } : {}),
         // Who it is from, either side of the pairing: a server this computer pulls from by this
-        // computer's catalog name for it, a client by its Orca's name for itself. It grants nothing here.
+        // computer's catalog name for it, a client by its OrcaFleet's name for itself. It grants nothing here.
         pairedSender: {
           computer: pulled
             ? pulled.serverName

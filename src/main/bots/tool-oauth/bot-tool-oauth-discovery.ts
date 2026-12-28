@@ -1,4 +1,4 @@
-// What an app's MCP address needs before a bot can use it: nothing, Orca's own sign-in, a sign-in
+// What an app's MCP address needs before a bot can use it: nothing, OrcaFleet's own sign-in, a sign-in
 // Orca can't make yet, or no answer worth deciding on. MCP authorization (2025-06-18) over RFC 9728
 // protected-resource metadata and RFC 8414 / OIDC authorization-server metadata.
 import { BoundedMap } from '#shared/collections/bounded-map'
@@ -82,7 +82,7 @@ function initialize({ send, url, signal }: SessionRequest, protocolVersion: stri
       params: {
         protocolVersion,
         capabilities: {},
-        clientInfo: { name: 'Orca', version: '1' }
+        clientInfo: { name: 'OrcaFleet', version: '1' }
       }
     })
   })

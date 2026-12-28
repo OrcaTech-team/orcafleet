@@ -110,7 +110,7 @@ function withServerTime(fetchImpl: typeof globalThis.fetch): {
 }
 
 /**
- * Runs `operation` with this account's Orca Cloud access token and the sign-in service's address,
+ * Runs `operation` with this account's OrcaFleet Cloud access token and the sign-in service's address,
  * refreshing once on a 401, as the connector's own token mint does; for calls beyond the connector's.
  */
 export function connectorAccountCloudCall(

@@ -160,12 +160,12 @@ const FILES_REPAIR_SQL =
   // Handed-off sessions titled with the opening of Orca's hand-off prompt.
   sessionFilesRepairSql(
     'handed_off_title_files_version',
-    `sessions.title LIKE 'Continue work from the prior Orca session%' OR sessions.title LIKE 'The saved chat history below provides context%'`
+    `sessions.title LIKE 'Continue work from the prior OrcaFleet session%' OR sessions.title LIKE 'The saved chat history below provides context%'`
   ) +
   // Bot chats titled with the recent-chats list or worker warning Orca puts before the request.
   sessionFilesRepairSql(
     'recent_chats_title_files_version',
-    `sessions.title LIKE '[Orca: your other chats active%' OR sessions.title LIKE '[Orca: Worker status%'`
+    `sessions.title LIKE '[OrcaFleet: your other chats active%' OR sessions.title LIKE '[OrcaFleet: Worker status%'`
   ) +
   // Claude titles opening with editor context, and Codex titles holding a `!` command's record.
   sessionFilesRepairSql(

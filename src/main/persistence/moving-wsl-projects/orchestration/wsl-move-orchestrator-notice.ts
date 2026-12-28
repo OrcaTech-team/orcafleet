@@ -27,7 +27,7 @@ export function withWslMoveOwnMoveNotice(
   context: { trigger: WslMoveOrchestratorTrigger }
 ): WslMoveOrchestratorRecord {
   if (context.trigger === 'user' || record.userAsked) {
-    // The user's own move got through: what Orca's own moves could not do is moot.
+    // The user's own move got through: what OrcaFleet's own moves could not do is moot.
     if (outcome.next === 'done' || outcome.next === 'waiting') {
       return withoutWslMoveNeedsAttention(next)
     }

@@ -91,7 +91,7 @@ export function readAgySignInInBackground(runtime: OrcaRuntimeService): void {
 }
 
 /** The HOME new host agy chats launch with, when it shares the login an account switch changes;
- *  a login shell or the agent's settings can set one other than Orca's own. Unknown after
+ *  a login shell or the agent's settings can set one other than OrcaFleet's own. Unknown after
  *  LAUNCH_HOME_WAIT_MS, or when unreadable. */
 export type AgyLaunchSettingsRuntime = {
   requireStore: () => { getSettings: () => LaunchEnvironmentSettings }

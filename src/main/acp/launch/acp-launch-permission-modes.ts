@@ -98,7 +98,7 @@ export function acpSharedLivePermissionModes(
   return acpLaunchPermissionModes(spec, mode === 'full-access')
 }
 
-/** A launch's permission facts: Orca's session modes, the starting choice, and whether the agent's
+/** A launch's permission facts: OrcaFleet's session modes, the starting choice, and whether the agent's
  *  own launch args or env hold full access, which only a restart can take away. */
 export function acpLaunchPermission(
   spec: Pick<AcpLaunchSpec, 'permissionModeConfig' | 'args' | 'fullAccessEnv'>,

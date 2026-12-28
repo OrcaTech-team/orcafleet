@@ -17,7 +17,7 @@ import {
   resolveSessionSourcePageId
 } from './browser-extension-tab-target'
 
-/** How long an extension's new tab waits for Orca's window and its restored workspaces. */
+/** How long an extension's new tab waits for OrcaFleet's window and its restored workspaces. */
 const MAIN_WINDOW_WAIT_MS = 30_000
 
 export type BrowserExtensionTabOpenPlacement = {
@@ -86,7 +86,7 @@ export async function openBrowserExtensionTab(
   // Why wait: extensions open tabs as they load (onInstalled), before Orca's window can take them.
   const mainWindow = profile ? await whenBrowserMainWindowReady(MAIN_WINDOW_WAIT_MS) : null
   if (!mainWindow || !profile) {
-    throw new BrowserExtensionApiError('Orca has no window to open a tab in')
+    throw new BrowserExtensionApiError('OrcaFleet has no window to open a tab in')
   }
   const target = browserExtensionTabTarget(profile, placement, {
     recentWorktreeId: recentWorktreeIdForBrowserProfile,

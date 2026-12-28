@@ -1,4 +1,4 @@
-// This desktop's own Orca account creates a paired computer's bot's app, from a one-time code.
+// This desktop's own OrcaFleet account creates a paired computer's bot's app, from a one-time code.
 import { botSlackCalls } from '@/lib/bot-connector-host-calls'
 import { refreshBotSlack } from '@/lib/bot-slack-state'
 import type { Bot } from '../../../../../shared/bot-types'

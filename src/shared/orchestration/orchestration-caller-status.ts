@@ -21,7 +21,7 @@ export type OrchestrationCallerShowResult = {
   terminal?: boolean
 }
 
-/** `orchestration.sessionAddress`: a session's Orca session ID, its `/clear` root's. */
+/** `orchestration.sessionAddress`: a session's OrcaFleet session ID, its `/clear` root's. */
 export type OrchestrationSessionAddressResult = { orcaSessionId: string }
 
 /** `orchestration.sessionActiveRuns`: the Runs with open work a chat coordinates, newest first, and

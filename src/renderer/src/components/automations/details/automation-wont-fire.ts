@@ -18,7 +18,7 @@ import {
 type ListedBot = BotConnectors & Pick<Bot, 'id'> & { hostId?: ExecutionHostId }
 
 /** "Won't run: needs the Slack connector" when the bot lacks a connector its events come through,
- *  or its host's Orca Cloud doesn't take webhooks. `webhooks` is the host's word; an older host
+ *  or its host's OrcaFleet Cloud doesn't take webhooks. `webhooks` is the host's word; an older host
  *  says nothing, and then its webhooks are taken to fire. `signedOut`: this computer is signed out
  *  of Orca, so its bots hear nothing through Orca Cloud. */
 export function automationWontFire<B extends ListedBot>(
@@ -38,9 +38,9 @@ export function automationWontFire<B extends ListedBot>(
     const label = hasAutomationSchedule(automation)
       ? translate(
           'bots.cloudSignIn.automationScheduledOnly',
-          'Runs on its schedule only: its events are paused while signed out of Orca'
+          'Runs on its schedule only: its events are paused while signed out of OrcaFleet'
         )
-      : translate('bots.cloudSignIn.automationPaused', 'Paused while signed out of Orca')
+      : translate('bots.cloudSignIn.automationPaused', 'Paused while signed out of OrcaFleet')
     return { bot: owner, label, needsConnector: false }
   }
   const unheard = automationUnheardSources(
@@ -69,9 +69,9 @@ export function automationWontFire<B extends ListedBot>(
     const label = scheduled
       ? translate(
           'automations.webhooksOffScheduled',
-          'Runs on its schedule only: Orca Cloud doesn’t support webhooks yet'
+          'Runs on its schedule only: OrcaFleet Cloud doesn’t support webhooks yet'
         )
-      : translate('automations.webhooksOff', 'Won’t run: Orca Cloud doesn’t support webhooks yet')
+      : translate('automations.webhooksOff', 'Won’t run: OrcaFleet Cloud doesn’t support webhooks yet')
     return { bot, label, needsConnector: false }
   }
   const connectors = new Intl.ListFormat(getIntlLocale(), { type: 'disjunction' }).format(names)

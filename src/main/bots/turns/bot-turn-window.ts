@@ -1,4 +1,4 @@
-// How one turn's messages read: whom each acts for, by Orca's own records, and so whom the turn does.
+// How one turn's messages read: whom each acts for, by OrcaFleet's own records, and so whom the turn does.
 import type {
   AgentJournalItemBody,
   AgentJournalRenderItem
@@ -209,7 +209,7 @@ export function readTurnWindow(
     const ran = openers.some((entry) => entry.reading.kind === 'conversation' && entry.reading.run)
     // Only the newest turn: one a worker's report reads back to is not the turn now running.
     const typedByOwner = index === 0 && window.every((item) => typedInOrcaByOwner(item, sends))
-    // An unstamped message is the owner's own; a paired device Orca can't place as the owner asked
+    // An unstamped message is the owner's own; a paired device OrcaFleet can't place as the owner asked
     // as someone it can't name.
     const askedBy = openers.flatMap((entry): readonly BotRequestAsker[] =>
       entry.reading.kind === 'asker'

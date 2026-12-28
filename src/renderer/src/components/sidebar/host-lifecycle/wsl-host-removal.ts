@@ -35,12 +35,12 @@ async function removeWslHostImpl(environmentId: string): Promise<void> {
 export function warnWslHostServerStop(serverStop: WslHostServerStop | undefined): boolean {
   if (serverStop?.stopped === true && serverStop.keptForOtherDesktops?.length) {
     // Another Orca on this computer shares the server, so only this Orca let go of it.
-    // Several unnamed peers all read "another Orca"; say it once.
+    // Several unnamed peers all read "another OrcaFleet"; say it once.
     const names = [...new Set(serverStop.keptForOtherDesktops)].join(', ')
     toast.info(
       translate(
         'auto.components.sidebar.wslHostRemoval.keptForOthers',
-        'Removed from this Orca. The host keeps running for {{value0}}.',
+        'Removed from this OrcaFleet. The host keeps running for {{value0}}.',
         { value0: names }
       )
     )
@@ -54,7 +54,7 @@ export function warnWslHostServerStop(serverStop: WslHostServerStop | undefined)
     toast.warning(
       translate(
         'auto.components.sidebar.wslHostRemoval.forgotten',
-        'Removed the host from Orca without stopping its server, which may still be running in the distro: {{value0}}',
+        'Removed the host from OrcaFleet without stopping its server, which may still be running in the distro: {{value0}}',
         { value0: wslHostStopReasonMessage(serverStop) }
       ),
       { duration: Infinity }
@@ -66,7 +66,7 @@ export function warnWslHostServerStop(serverStop: WslHostServerStop | undefined)
     toast.warning(
       translate(
         'auto.components.sidebar.wslHostRemoval.pending',
-        'Orca didn’t remove the host yet: {{value0}} Remove it again to retry; if Orca still can’t stop its server, it removes the host anyway. Or connect it to keep it.',
+        'OrcaFleet didn’t remove the host yet: {{value0}} Remove it again to retry; if OrcaFleet still can’t stop its server, it removes the host anyway. Or connect it to keep it.',
         { value0: wslHostStopReasonMessage(serverStop) }
       ),
       { duration: Infinity }

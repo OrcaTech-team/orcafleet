@@ -32,7 +32,7 @@ export type AgentMessageSender = Readonly<{
   bot?: true
   /** The paired computer the mail came from, by the name it gave; absent for this Orca's own senders. */
   host?: string
-  /** That bot's avatar as its own Orca stores it, for a bot this Orca's catalog doesn't hold. */
+  /** That bot's avatar as its own OrcaFleet stores it, for a bot this OrcaFleet's catalog doesn't hold. */
   botAvatar?: string
   /** That bot's id on its own computer, for matching it in the viewer's multi-host bot catalog. */
   botId?: string

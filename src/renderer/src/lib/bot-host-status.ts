@@ -69,7 +69,7 @@ export async function readBotHostStatus(
     : pairedStatus(hostId)
 }
 
-/** Whether the host's Orca has `capability`; this app's own runtime is this build, so it does. */
+/** Whether the host's OrcaFleet has `capability`; this app's own runtime is this build, so it does. */
 export function botHostHas(
   hostId: ExecutionHostId,
   capability: string,

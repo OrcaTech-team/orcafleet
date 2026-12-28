@@ -63,7 +63,7 @@ export function larkRequests(
   { conversation, fill }: Pick<JournalConnectorReplyRow, 'conversation'> & { fill: AnswerFill },
   ids: readonly string[]
 ): readonly string[] {
-  // An interim reply's id is Orca's own, so its requests are those of its turn.
+  // An interim reply's id is OrcaFleet's own, so its requests are those of its turn.
   if (ids.some(isLocalDirectDeliveryId)) {
     const noted = turns.get(`${conversation.externalId}\0${fill.turnStartedAt}`) ?? []
     return noted.length > MAX_REQUESTS ? [] : noted

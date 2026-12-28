@@ -79,7 +79,7 @@ export async function agentOwnMcpConfig(
   const normalizedCwd = cwd === null ? null : compareKey(cwd)
   const inFolder = ({ projectPath }: { projectPath?: string }): boolean =>
     !projectPath || (normalizedCwd !== null && compareKey(projectPath) === normalizedCwd)
-  // Every name the agent's files hold is taken, even one whose entry Orca can't read: Codex would
+  // Every name the agent's files hold is taken, even one whose entry OrcaFleet can't read: Codex would
   // merge a same-named server into it. The agent loads Orca's own bridge entries too: one this Orca
   // keeps for a server (Grok's, Cursor's and Droid's files) already serves it, so the session isn't
   // given it a second time.

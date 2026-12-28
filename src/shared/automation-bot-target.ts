@@ -4,7 +4,7 @@ import type { BotAgentSetup } from './bots/settings/bot-agent-setup'
  *  chat the target names. */
 export type AutomationBotRunsIn = 'new' | 'chat'
 /**
- * A channel goes through the bot's Slack app; a Linear issue through Orca's Linear app. channel and
+ * A channel goes through the bot's Slack app; a Linear issue through OrcaFleet's Linear app. channel and
  * linearIssue keep the id or key (C0123ABCD, ENG-123) older clients read and save back; where the
  * host's Orca Cloud takes refs, ref (slack:T1:C1, linear:<org>:<issueId>) is where it posts, and label
  * what people see. 'thread' answers in the Slack thread, pull request or issue the event happened on.

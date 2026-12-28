@@ -45,7 +45,7 @@ export type BrowserExtensionRequestedUrl =
 
 /**
  * Every URL an extension asks Orca to open goes through here. Relative URLs resolve against the
- * caller's own origin (Chrome semantics); everything else must pass Orca's typed-URL rules.
+ * caller's own origin (Chrome semantics); everything else must pass OrcaFleet's typed-URL rules.
  */
 export function resolveBrowserExtensionRequestedUrl(
   rawUrl: string | undefined,

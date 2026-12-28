@@ -95,8 +95,8 @@ function noRuntimeError(agent: string): Error {
   const command = agent === 'antigravity' && agentSessionInstallCommand(agent, process.platform)
   return new Error(
     command
-      ? `Orca no longer installs agy. Install it with: ${command}`
-      : `Orca installs no runtime for ${agent}.`
+      ? `OrcaFleet no longer installs agy. Install it with: ${command}`
+      : `OrcaFleet installs no runtime for ${agent}.`
   )
 }
 
@@ -170,7 +170,7 @@ function acpInstallation(
   })
 }
 
-/** These chats run the user's own install when the host has one, so Orca's copy is the fallback. */
+/** These chats run the user's own install when the host has one, so OrcaFleet's copy is the fallback. */
 function agentCliInstallation(
   agent: ManagedAgentCliId,
   runtime: OrcaRuntimeService,
@@ -235,7 +235,7 @@ export function reclaimManagedRuntimeReleasesAtLaunch(runtime: OrcaRuntimeServic
 function removeRetiredAgyCopies(dataDirectory: string): void {
   for (const name of ['agy', 'antigravity']) {
     void removeTree(join(dataDirectory, 'agent-runtimes', name)).catch((error: unknown) =>
-      console.warn(`[managed-runtime] Orca's old ${name} copy not removed yet:`, error)
+      console.warn(`[managed-runtime] OrcaFleet's old ${name} copy not removed yet:`, error)
     )
   }
 }

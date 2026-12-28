@@ -44,7 +44,7 @@ export type AgentMcpConfigContext = {
   homeDir: string
   env: NodeJS.ProcessEnv
   platform: NodeJS.Platform
-  /** `env` is one session's launch environment, not Orca's own. */
+  /** `env` is one session's launch environment, not OrcaFleet's own. */
   forLaunch?: boolean
 }
 

@@ -41,7 +41,7 @@ export function evaluatePtyDeliveryHold(args: {
   /** Rules out a suggestion, which `providerHasDraft` can't. */
   providerHoldsTypedText?: () => boolean
   showsOwnMailNotice?: () => boolean
-  /** Whether Pi's input box holds text, as Orca's Pi extension last reported it. */
+  /** Whether Pi's input box holds text, as OrcaFleet's Pi extension last reported it. */
   reportedDraft?: boolean
 }): PtyDeliveryHold {
   if (args.awaitingUserInput) {

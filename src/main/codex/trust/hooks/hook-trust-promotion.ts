@@ -145,7 +145,7 @@ export function snapshotCodexRuntimeHookTrustProvenance(
   runtimeHomePath: string = getOrcaManagedCodexHomePath()
 ): boolean {
   try {
-    // Why: a snapshot of another writer's edit would later pass for Orca's own output.
+    // Why: a snapshot of another writer's edit would later pass for OrcaFleet's own output.
     assertGuardedFileCurrent(join(runtimeHomePath, 'config.toml'))
     const runtimeHooksPath = join(runtimeHomePath, 'hooks.json')
     const canonicalRuntimeHooksPath = getCodexExplicitHomeHookSourcePath(runtimeHooksPath)

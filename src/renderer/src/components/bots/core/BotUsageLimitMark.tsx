@@ -41,7 +41,7 @@ export function usageLimitStopTip(
   })
 }
 
-/** The sidebar badge's two-line tip: what happened, then when it resumes (or resets, when Orca won't
+/** The sidebar badge's two-line tip: what happened, then when it resumes (or resets, when OrcaFleet won't
  *  continue it). */
 export type UsageLimitStopBadgeTip = { title: string; detail: string }
 

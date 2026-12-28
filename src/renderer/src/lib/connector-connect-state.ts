@@ -232,7 +232,7 @@ export async function startConnectorConnect(
     await settle(hostId, source, request, { ok: true, value: result.value })
     return
   }
-  // No loopback on the host: the trip ends at the client loopback or "Open Orca", or expires.
+  // No loopback on the host: the trip ends at the client loopback or "Open OrcaFleet", or expires.
   setTimeout(
     () => {
       forgetPairedConnectorReturn(source, pairedReturn)
@@ -271,7 +271,7 @@ export async function connectAnotherAccount(
   await startConnectorConnect(hostId, source, { ...options, switchAccount: true })
 }
 
-/** The "Open Orca" fallback's result, redeemed at once on the host whose trip it ended. */
+/** The "Open OrcaFleet" fallback's result, redeemed at once on the host whose trip it ended. */
 export async function redeemConnectorLink(
   source: ConnectorConnectSource,
   result: string,

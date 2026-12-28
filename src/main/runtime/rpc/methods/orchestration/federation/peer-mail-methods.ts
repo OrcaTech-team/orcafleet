@@ -38,7 +38,7 @@ const NOTHING_DELIVERED = { effectsApplied: false } as const
 const MAX_PULL_WAIT_MS = 25_000
 const PULL_PAGE_SIZE = 50
 
-/** Mail between servers comes only from a paired computer's Orca or a teammate's (over a share's
+/** Mail between servers comes only from a paired computer's OrcaFleet or a teammate's (over a share's
  *  device, admitted by `teammateMethodClass`), never a phone or this Orca's own clients. */
 export function requireRuntimePairing(
   ctx: Pick<RpcContext, 'clientKind' | 'pairedDeviceId' | 'authenticatedCallerFingerprint'>
@@ -50,7 +50,7 @@ export function requireRuntimePairing(
   ) {
     throw new OrchestrationError(
       'mail_requires_server_pairing',
-      'Agent mail between Orca servers comes only from a paired computer. Nothing was delivered.',
+      'Agent mail between OrcaFleet servers comes only from a paired computer. Nothing was delivered.',
       NOTHING_DELIVERED
     )
   }

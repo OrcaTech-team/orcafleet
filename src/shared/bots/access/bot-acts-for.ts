@@ -23,7 +23,7 @@ export type BotRequestAsker = { kind: 'owner' } | BotRequestPerson | { kind: 'un
 
 export const OWNER_ACTS_FOR: readonly BotRequestAsker[] = [{ kind: 'owner' }]
 
-/** Whether every person named is the bots' owner, by Orca's record or the cloud's verdict. */
+/** Whether every person named is the bots' owner, by OrcaFleet's record or the cloud's verdict. */
 export function actsForOwner(askers: readonly BotRequestAsker[]): boolean {
   return (
     askers.length > 0 &&

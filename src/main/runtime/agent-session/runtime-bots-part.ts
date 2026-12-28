@@ -304,7 +304,7 @@ export class RuntimeBotsPart implements RuntimeBots, BotMessagingHosts {
     return this.externalConversations.current()
   }
 
-  /** Posts the owner's Orca-typed messages to their bot chats' Slack threads; null without a store. */
+  /** Posts the owner's OrcaFleet-typed messages to their bot chats' Slack threads; null without a store. */
   getSlackMirror(): SlackMirror | null {
     return this.externalConversations.slackMirror()
   }

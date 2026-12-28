@@ -1,4 +1,4 @@
-// "Open in Orca" and "Review in Orca" across this computer and every paired server, as the phone resolves them.
+// "Open in OrcaFleet" and "Review in OrcaFleet" across this computer and every paired server, as the phone resolves them.
 import { toast } from 'sonner'
 import { translate } from '@/i18n/i18n'
 import { callRuntimeRpc } from '@/runtime/rpc/calls/runtime-rpc-call'
@@ -254,7 +254,7 @@ export function openBotLinkItem(botId: string, number: number): Promise<void> {
         toast.info(
           translate(
             'bots.deepLink.itemNotOwner',
-            "This work is tracked in its owner's Orca. Only the agent's owner can open it."
+            "This work is tracked in its owner's OrcaFleet. Only the agent's owner can open it."
           )
         )
         return log('missing')
@@ -284,7 +284,7 @@ export function openBotLinkItem(botId: string, number: number): Promise<void> {
   ).catch((error: unknown) => log('failed', error))
 }
 
-/** The owner's "Review in Orca": each connected computer in turn, until the one with the request's bot takes it. */
+/** The owner's "Review in OrcaFleet": each connected computer in turn, until the one with the request's bot takes it. */
 export async function openAccessRequestLink(token: string): Promise<void> {
   const outcome = await redeemOnFirstHost(
     readLiveBotHostIds(),

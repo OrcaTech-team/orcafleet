@@ -50,7 +50,7 @@ export function AntigravityAgyAccountRows({
   reorder?: (accountIds: string[]) => void
   rename?: AntigravityAccountRename
   pause?: AccountsPanePaused
-  /** This host's in-app agy sign-in; absent where Orca can't run it (a WSL distro). */
+  /** This host's in-app agy sign-in; absent where OrcaFleet can't run it (a WSL distro). */
   signIn?: AntigravityChatSignInControls
   /** Chats sign in another way, so agy's active account serves only the terminal. */
   terminalOnly?: boolean

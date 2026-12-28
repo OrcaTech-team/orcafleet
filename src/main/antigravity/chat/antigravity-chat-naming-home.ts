@@ -1,4 +1,4 @@
-// Chat naming on agy runs each time on a home of its own, never agy's ~/.gemini or Orca's chat home,
+// Chat naming on agy runs each time on a home of its own, never agy's ~/.gemini or OrcaFleet's chat home,
 // so its session lands in no history anyone reads; Orca removes the home once agy exits.
 
 import { stat } from 'node:fs/promises'

@@ -134,7 +134,7 @@ export class BrowserPageViewports {
     let userAgentCleared = true
     if (guest && !guest.isDestroyed()) {
       if (previousHeld?.keepUserAgent && !keepUserAgent && source !== 'load') {
-        // agent-browser's device user agent outlives the metrics; Orca's own identity takes over again.
+        // agent-browser's device user agent outlives the metrics; OrcaFleet's own identity takes over again.
         // A destroyed guest or detached debugger already dropped it.
         attempt.identity = cdp.beginViewportSetting(guest, 'identity')
         userAgentCleared =

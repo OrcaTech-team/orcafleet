@@ -127,7 +127,7 @@ function settledView(
     note
   })
   const install = t('components.managed-runtime.installShort', 'Install')
-  // The host's own copy always runs while it exists, so installing Orca's would change nothing.
+  // The host's own copy always runs while it exists, so installing OrcaFleet's would change nothing.
   // If that copy goes away, the row falls through to Not installed · Install. For the same reason
   // a failed install of Orca's copy isn't shown here (the chat card keeps its own Retry); a failed
   // Remove is, since the user asked for it from this row.
@@ -148,7 +148,7 @@ function settledView(
           })
         : t('components.managed-runtime.reinstall', 'Reinstall {{agent}}', { agent })
     return view(
-      t('components.managed-runtime.installedByOrca', 'Installed by Orca · {{version}}', {
+      t('components.managed-runtime.installedByOrca', 'Installed by OrcaFleet · {{version}}', {
         version: state.installedVersion
       }),
       null,
@@ -168,7 +168,7 @@ function settledView(
         : null
     const status = t(
       'components.managed-runtime.installedByOrca',
-      'Installed by Orca · {{version}}',
+      'Installed by OrcaFleet · {{version}}',
       {
         version: state.installedVersion
       }

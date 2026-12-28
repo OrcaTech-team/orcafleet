@@ -185,7 +185,7 @@ export type AcpLaunchSpec = AcpToolFreeStore & {
   dialect: AcpDialect
   /** Dialect override when a host-home launch runs under a saved auth method. */
   dialectForAuth?(auth?: AntigravityChatAuthConfig): AcpDialect
-  /** Initialize's fixed identity for an agent that needs one; absent sends Orca's. */
+  /** Initialize's fixed identity for an agent that needs one; absent sends OrcaFleet's. */
   clientInfo?: acpProtocol.Implementation
   loginCommand: readonly string[]
   /** Selects authentication from the execution host's resolved launch inputs. */
@@ -210,7 +210,7 @@ export type AcpLaunchSpec = AcpToolFreeStore & {
   ): void
   classifyAuthError?: AcpAuthErrorClassifier
   /** Launches read the account type Orca's Chat saves (its key, gcloud project and settings),
-   *  like the managed server's; set for a host program run on Orca's own home for it. */
+   *  like the managed server's; set for a host program run on OrcaFleet's own home for it. */
   readsAntigravityChatAuth?: boolean
   account: AcpAccountBinding
   /** Release floors or a family selector, checked before creation and at every launch. */

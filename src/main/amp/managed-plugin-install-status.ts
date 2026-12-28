@@ -84,7 +84,7 @@ export function statusFromState(
         state: 'partial',
         configPath: pluginPath,
         managedHooksPresent: false,
-        detail: 'Amp Orca status plugin exists but is not Orca-managed'
+        detail: 'Amp OrcaFleet status plugin exists but is not OrcaFleet-managed'
       }
     case 'error':
       return {

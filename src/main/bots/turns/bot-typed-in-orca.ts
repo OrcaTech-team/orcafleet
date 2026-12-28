@@ -1,4 +1,4 @@
-// Whether a message in a bot's chat is one a person typed in Orca, read from Orca's own record of the
+// Whether a message in a bot's chat is one a person typed in OrcaFleet, read from OrcaFleet's own record of the
 // send: never Orca's own message (a continue after a restart or a usage limit), an agent's, an
 // automation's or a connector delivery's.
 import type {

@@ -21,7 +21,7 @@ export function canonicalOrcaSessionId(
   return createCanonicalOrcaSessionResolver(store)(orcaSessionId)
 }
 
-/** A chat row's Orca session ID: its conversation's /clear root, from one lineage index. */
+/** A chat row's OrcaFleet session ID: its conversation's /clear root, from one lineage index. */
 export function createChatOrcaSessionIdResolver(
   store: ClearLineageReader | null = readAgentSessionRecordStore()
 ): (sessionId: string) => string {

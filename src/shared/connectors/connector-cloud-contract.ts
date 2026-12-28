@@ -105,7 +105,7 @@ export type ConnectorBot = {
   /** The Slack user ids the owner lets ask the bot. */
   members: string[]
   paused: boolean
-  /** How people name it where bots share one app: "@Orca reviewer", label `bot:reviewer`. */
+  /** How people name it where bots share one app: "@OrcaFleet reviewer", label `bot:reviewer`. */
   handle?: string
   /** Workspaces of a shared-app source (Linear, GitHub installations) it answers in, with who may ask there. */
   sharedAppWorkspaces?: ConnectorBotWorkspace[]

@@ -42,7 +42,7 @@ export const CONNECTOR_CLOUD_FEATURES = [
   // A file's bytes go straight between the CLI and the source: reply and attach stage an `upload`
   // and post its `files`; read's `stream` answers a link to the bytes. No Orca size cap.
   'files.direct',
-  // The owner's Orca-typed messages post into the chat's Slack thread (connector-slack-mirror-contract.ts).
+  // The owner's OrcaFleet-typed messages post into the chat's Slack thread (connector-slack-mirror-contract.ts).
   'slack.mirror'
 ] as const
 export type ConnectorCloudFeature = (typeof CONNECTOR_CLOUD_FEATURES)[number]

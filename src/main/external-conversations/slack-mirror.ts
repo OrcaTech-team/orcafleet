@@ -1,4 +1,4 @@
-// Posts the owner's Orca-typed messages into their bot chat's Slack thread, and holds the turn's
+// Posts the owner's OrcaFleet-typed messages into their bot chat's Slack thread, and holds the turn's
 // reply until those posts settled, so Slack never shows an answer before its question.
 import type { AgentJournalMessageItem } from '../../shared/agent-session/journal/agent-session-journal-types'
 import {
@@ -46,7 +46,7 @@ export type SlackMirrorDeps = SlackMirrorLinkDeps & {
   cloud: () => SlackMirrorCloud | null
   /** The Orca account's name, posted beside the words. */
   orcaName: () => string
-  /** A bot's "Post my Orca messages to Slack threads I start"; undefined reads as on. */
+  /** A bot's "Post my OrcaFleet messages to Slack threads I start"; undefined reads as on. */
   botSetting: (botId: string) => boolean | undefined
   /** A message of the chat, read back for Retry. */
   readMessage: (sessionId: string, itemId: string) => Promise<AgentJournalMessageItem | null>

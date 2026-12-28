@@ -271,7 +271,7 @@ export function personHomeName(person: string): string {
   return `${person}’s ${BOT_HOME_NAME}`
 }
 
-/** The owner's name to a teammate: their Orca account's, else this (a signed-out host). */
+/** The owner's name to a teammate: their OrcaFleet account's, else this (a signed-out host). */
 export const BOT_OWNER_FALLBACK_NAME = 'Owner'
 
 /** The owner's Home as a teammate reads it. */

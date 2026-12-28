@@ -141,7 +141,7 @@ export function createPluginFrameEnvelopeHandler(
   const callHostMethod = options.callHostMethod ?? callPanelActionViaPreload
   // Ids the frame cancelled while main was still running the call; their answers are dropped.
   const inFlight = new Set<number>()
-  // A components panel's hidden guest never has a real press of its own; only Orca's grant counts.
+  // A components panel's hidden guest never has a real press of its own; only OrcaFleet's grant counts.
   const admitsGesture = createPluginFrameGestureGate(
     options.declarative ? (options.consumeHostActivation ?? (() => false)) : undefined
   )

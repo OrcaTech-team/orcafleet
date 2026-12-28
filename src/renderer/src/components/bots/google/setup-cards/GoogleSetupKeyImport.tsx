@@ -1,4 +1,4 @@
-// Saving the setup's app key, and importing it by hand when Orca didn't pick it up.
+// Saving the setup's app key, and importing it by hand when OrcaFleet didn't pick it up.
 import type { GoogleSetupRun } from '../../../../../../shared/google/google-setup-run'
 import type React from 'react'
 import {
@@ -62,7 +62,7 @@ export function GoogleSetupKeyImport({
   })
   return (
     <div className="mt-2 text-xs text-muted-foreground">
-      {t('bots.googleSetup.keyMissed', 'Downloaded the key and Orca didn’t pick it up?')}{' '}
+      {t('bots.googleSetup.keyMissed', 'Downloaded the key and OrcaFleet didn’t pick it up?')}{' '}
       <Button
         variant="link"
         size="inlineText"

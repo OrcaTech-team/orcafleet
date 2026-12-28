@@ -1,4 +1,4 @@
-// One account connector's state per host as Orca Cloud reports it (GitHub's link and installs, Linear's
+// One account connector's state per host as OrcaFleet Cloud reports it (GitHub's link and installs, Linear's
 // workspaces): read on demand, shared by every surface for that host, and followed while the owner is
 // away on the provider's page. Each connector supplies only how to read it and what a change is.
 import { useEffect, useSyncExternalStore } from 'react'

@@ -46,7 +46,7 @@ const agyOrcaHomeListeners = createListenerSet()
 
 export const lastAntigravityChatRunsInOrcaHome = (): boolean => lastRunsInOrcaHome
 
-/** Where new chats run on this host for the saved method: agy's own home (true) or Orca's. */
+/** Where new chats run on this host for the saved method: agy's own home (true) or OrcaFleet's. */
 export function antigravityChatRunsOnAgyHome(savedAuth: unknown): boolean {
   const personal = savedChatAuthIsPersonal(savedAuth)
   lastRunsInOrcaHome = !personal

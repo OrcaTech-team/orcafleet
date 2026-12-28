@@ -28,7 +28,7 @@ export type CodeEditorTheme = {
   override: CodeEditorThemeOverride | null
 }
 
-// Why Monaco's own vs / vs-dark colors: Orca's code surfaces must match what Monaco paints.
+// Why Monaco's own vs / vs-dark colors: OrcaFleet's code surfaces must match what Monaco paints.
 const BUILT_IN_COLORS: Record<ThemeBase, CodeEditorColors> = {
   light: {
     background: '#fffffe',

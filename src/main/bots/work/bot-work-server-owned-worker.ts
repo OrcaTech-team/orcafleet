@@ -79,7 +79,7 @@ export function projectServerOwnedWorker(
     startFailed: record.worker_state === null && record.status === 'failed',
     host: record.environment_id,
     hostName,
-    // The workspace is the server's; this Orca's record doesn't name it.
+    // The workspace is the server's; this OrcaFleet's record doesn't name it.
     worktreeId: null,
     startedAt: epochMs(record.created_at) ?? Date.now(),
     settledAt: state === 'working' || state === 'unverifiable' ? null : epochMs(record.updated_at)

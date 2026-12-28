@@ -14,7 +14,7 @@ import {
   type PersonSends
 } from '../turns/bot-typed-in-orca'
 
-/** The turn's askers, and someone Orca can't name when a paired device it can't place as the owner or
+/** The turn's askers, and someone OrcaFleet can't name when a paired device it can't place as the owner or
  *  a teammate typed in the turn, so the receiving bot never reads the request as the owner's. */
 export function requestAskersOf(
   turn: Pick<BotActingTurn, 'askers' | 'typedByUnnamed'>
@@ -24,7 +24,7 @@ export function requestAskersOf(
     : turn.askers
 }
 
-/** Whom a turn the owner typed acts for: its conversation's people, less a stale someone Orca couldn't
+/** Whom a turn the owner typed acts for: its conversation's people, less a stale someone OrcaFleet couldn't
  *  name. Beside anyone else that one stays, or the request would read as a teammate's alone. */
 export function ownerTypedActsFor(
   conversation: readonly BotRequestAsker[]

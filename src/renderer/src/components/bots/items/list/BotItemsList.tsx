@@ -1,4 +1,4 @@
-// A bot's items in groups: Needs you (led by Orca's asks) and In progress open; Planned, Snoozed, Stale
+// A bot's items in groups: Needs you (led by OrcaFleet's asks) and In progress open; Planned, Snoozed, Stale
 // and Closed folded. Each shows five rows, then Show N more or, open, Show fewer. Checked rows get the
 // floating pill; Stale's header cancels them all. Asks have no checkbox, so selection and ranges never reach them.
 import { useLayoutEffect, useMemo, useRef, useState } from 'react'

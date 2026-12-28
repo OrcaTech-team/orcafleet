@@ -1,4 +1,4 @@
-// Hermes runs every chat's tools in one gateway per profile. Orca's plugin there hands each tool the
+// Hermes runs every chat's tools in one gateway per profile. OrcaFleet's plugin there hands each tool the
 // environment Orca wrote for its session (Hermes' per-session env hook, 0.23.1+), read at each spawn.
 import { randomBytes } from 'node:crypto'
 import { access, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises'
@@ -24,7 +24,7 @@ import {
   HERMES_SESSION_ID_PATTERN
 } from './hermes-managed-plugin-source'
 
-const GATEWAY_OUTDATED = "Hermes' gateway runs an older Orca plugin and did not reload it"
+const GATEWAY_OUTDATED = "Hermes' gateway runs an older OrcaFleet plugin and did not reload it"
 
 export const publishHermesSessionToolEnv: PublishSharedToolProcessSessionEnv = async ({
   env,
@@ -35,7 +35,7 @@ export const publishHermesSessionToolEnv: PublishSharedToolProcessSessionEnv = a
   agentVersion
 }) => {
   if (!new RegExp(`^${HERMES_SESSION_ID_PATTERN}$`).test(providerSessionId)) {
-    throw new Error('Hermes named its session with characters Orca does not write to a file name')
+    throw new Error('Hermes named its session with characters OrcaFleet does not write to a file name')
   }
   const home = await chatProfileHome(env)
   // Without Orca's plugin loaded in this profile nothing reads the file; its tools keep no identity.
@@ -88,7 +88,7 @@ export const hermesSessionEnvGap: SharedToolProcessSessionEnvGap = async ({
   }
   const home = await chatProfileHome(env)
   if (home === null || !(await pluginEnabled(home))) {
-    return "Orca's agent status hooks for Hermes are off in the Hermes profile its chats run in"
+    return "OrcaFleet's agent status hooks for Hermes are off in the Hermes profile its chats run in"
   }
   return (await ensureHermesGatewayPluginCurrent(home)) === 'stale' ? GATEWAY_OUTDATED : null
 }
@@ -113,12 +113,12 @@ async function writeStaged(file: string, values: Readonly<Record<string, string 
   await rename(staged, file)
 }
 
-/** A bot's tools carry its limits only through Orca's plugin, on a Hermes with per-session env,
+/** A bot's tools carry its limits only through OrcaFleet's plugin, on a Hermes with per-session env,
  *  in a gateway that loaded this build's plugin (reloaded in place when it predates it). */
 function assertBotToolsCanBeReached(installed: boolean, version: string | undefined): void {
   if (!installed) {
     throw new AgentSessionAcquisitionRefusal(
-      "Hermes bots need Orca's agent status hooks for Hermes.",
+      "Hermes bots need OrcaFleet's agent status hooks for Hermes.",
       'botToolsNeedStatusHooks'
     )
   }

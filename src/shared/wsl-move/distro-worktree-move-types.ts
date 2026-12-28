@@ -105,7 +105,7 @@ export type LeftDistroWorktree = {
   branch: string | null
   /** False when Orca had removed the new folder again. */
   hasNewFolder: boolean
-  /** The old folder has its branch; only the new folder stayed, with files that aren't Orca's. */
+  /** The old folder has its branch; only the new folder stayed, with files that aren't OrcaFleet's. */
   branchIsBack?: true
 }
 

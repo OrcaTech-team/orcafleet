@@ -1,4 +1,4 @@
-// What an automation run's row says, from Orca's own record of the run. The desktop translates each
+// What an automation run's row says, from OrcaFleet's own record of the run. The desktop translates each
 // phrase by its key; the phone reads the English.
 import type { AutomationRunMessage, AutomationRunMessageEvent } from './automation-run-message'
 import { SCHEDULED_START_WINDOW_MS } from './scheduling/automation-schedule-spread'

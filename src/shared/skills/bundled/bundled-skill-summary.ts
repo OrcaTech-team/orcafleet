@@ -38,13 +38,13 @@ const OP_PLAN_STATE: Readonly<Record<BundledSkillOpKind, BundledSkillPlanState>>
 
 export const BUNDLED_SKILL_LEAVE_REASON_TEXT: Readonly<Record<BundledSkillLeaveReason, string>> = {
   // Why neutral: an older Orca release with extra files and a hand edit both land here.
-  edited: "This copy differs from Orca's",
-  'other-build': 'Installed by another Orca version',
+  edited: "This copy differs from OrcaFleet's",
+  'other-build': 'Installed by another OrcaFleet version',
   other: 'A different skill uses this name',
-  unwritable: "Orca can't write to this folder",
-  unreadable: "Orca can't read every file",
+  unwritable: "OrcaFleet can't write to this folder",
+  unreadable: "OrcaFleet can't read every file",
   busy: 'Another install is still running',
-  'shared-not-current': "The shared copy isn't Orca's"
+  'shared-not-current': "The shared copy isn't OrcaFleet's"
 }
 
 /** What Update does at one location, for plain-text surfaces; the app translates its own. */
@@ -175,7 +175,7 @@ export function isBundledSkillAutoUpdateOp(
   )
 }
 
-/** A location already holds exactly this build's bytes; executing records it as Orca's copy. */
+/** A location already holds exactly this build's bytes; executing records it as OrcaFleet's copy. */
 export function holdsCurrentBundledSkillCopy(entry: BundledSkillPlanEntry): boolean {
   return entry.ops.some(
     (op) =>
@@ -281,7 +281,7 @@ export type BundledSkillOutcomeSummary = {
   text: BundledSkillOutcomeText
   /** Printed as warnings; never part of the exit code. */
   leftAlone: BundledSkillLeftAlone[]
-  /** e.g. "Updated - 1 skipped: This copy differs from Orca's". */
+  /** e.g. "Updated - 1 skipped: This copy differs from OrcaFleet's". */
   line: string
 }
 

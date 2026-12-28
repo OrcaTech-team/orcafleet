@@ -21,7 +21,7 @@ import {
 import { getRuntimeOwnedSshTargetId } from '../ssh/targets/ssh-target-runtime-ownership'
 
 /**
- * The one answer to "may Orca dial this VM in the background?" (#36363). A VM is asleep while its
+ * The one answer to "may OrcaFleet dial this VM in the background?" (#36363). A VM is asleep while its
  * record says suspended (or its resume failed) and no wake is under way. Background reconnects,
  * health probes and polling must not dial it then: a provider that resumes on a new SSH login or
  * connection would wake it, and the sleep would save nothing. A wake (opening the workspace,

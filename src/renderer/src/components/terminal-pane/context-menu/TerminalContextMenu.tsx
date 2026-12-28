@@ -328,19 +328,19 @@ function TerminalContextMenuItems({
             copy={{
               label: t(
                 'components.terminalPane.TerminalContextMenu.copyOrcaSessionId',
-                'Copy Orca Session ID'
+                'Copy OrcaFleet Session ID'
               ),
               tooltip: t(
                 'components.terminalPane.TerminalContextMenu.orcaSessionIdTooltip',
-                "Orca's ID for this agent, separate from the agent CLI's own session ID. Agents use it to refer to each other through Orca."
+                "OrcaFleet's ID for this agent, separate from the agent CLI's own session ID. Agents use it to refer to each other through OrcaFleet."
               ),
               copied: t(
                 'components.terminalPane.TerminalContextMenu.orcaSessionIdCopied',
-                'Orca session ID copied'
+                'OrcaFleet session ID copied'
               ),
               failed: t(
                 'components.terminalPane.TerminalContextMenu.orcaSessionIdCopyFailed',
-                'Unable to copy Orca session ID'
+                'Unable to copy OrcaFleet session ID'
               )
             }}
           />

@@ -9,7 +9,7 @@ import { botHomeName, botHomes, legacyTeammateHomeNames } from '#shared/bots/cha
 
 type NamedRecord = { sessionId: string; conversationName?: string; conversationNameSource?: 'user' }
 
-/** A teammate Home's title, and the names Orca saved on one in older builds (not the owner's). */
+/** A teammate Home's title, and the names OrcaFleet saved on one in older builds (not the owner's). */
 type TeammateHome = { name: string; orcaNames: ReadonlySet<string> }
 
 /** The bots whose share rows title their teammates' Homes: the store's own dependency, handed to it

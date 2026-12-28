@@ -32,7 +32,7 @@ export type RuntimeWorktreeAgentRow = {
   paneKey: string
   /** What `worker-start --terminal` takes for this agent: its terminal handle, or a chat's session address. Old hosts omit it. */
   address?: string
-  /** The host's Orca id for this agent's conversation (a chat's /clear root); old hosts omit it. */
+  /** The host's OrcaFleet id for this agent's conversation (a chat's /clear root); old hosts omit it. */
   orcaSessionId?: string
   parentPaneKey: string | null
   /** Nesting from a past assignment: this row's news is still yours, and the parent's title stands. */

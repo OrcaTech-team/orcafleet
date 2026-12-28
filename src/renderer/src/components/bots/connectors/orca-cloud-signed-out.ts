@@ -1,4 +1,4 @@
-// Whether a bot's Orca Cloud features wait on this window's Orca sign-in.
+// Whether a bot's OrcaFleet Cloud features wait on this window's Orca sign-in.
 import { useAppStore } from '@/store'
 import { useAppStoreKey } from '@/store/use-app-store-keys'
 import { useBotHostConnectorStatus } from '@/lib/bot-catalog'

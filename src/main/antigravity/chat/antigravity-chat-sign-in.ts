@@ -58,7 +58,7 @@ export function reserveAntigravityAutomaticLoginWrite(): (() => void) | undefine
   return () => void (automaticWrite = false)
 }
 
-/** While a sign-in runs, agy's slot may hold a login Orca hasn't saved yet. */
+/** While a sign-in runs, agy's slot may hold a login OrcaFleet hasn't saved yet. */
 export const antigravitySignInHoldsNativeLogin = (): boolean => active !== null
 
 /** Settles once the running sign-in lets go of agy's login, after its `signedIn` work. */

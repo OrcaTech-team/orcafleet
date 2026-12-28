@@ -55,7 +55,7 @@ export async function readClaudeThemeOwnership(): Promise<OwnershipByConfigDir |
   return owned
 }
 
-/** One config dir's record, read and written under Orca's managed-hook lock. */
+/** One config dir's record, read and written under OrcaFleet's managed-hook lock. */
 export type ClaudeThemeOwnershipSlot = {
   entry: ClaudeThemeOwnership | undefined
   /** Saves `next` (undefined removes it) before the caller goes on. */
@@ -63,7 +63,7 @@ export type ClaudeThemeOwnershipSlot = {
 }
 
 /**
- * Runs `edit` with a fresh read of `configDir`'s record under Orca's cross-process managed-hook lock,
+ * Runs `edit` with a fresh read of `configDir`'s record under OrcaFleet's cross-process managed-hook lock,
  * so two Orca builds never drop each other's entries or edit settings.json for the theme at once.
  */
 export async function withClaudeThemeOwnership<T>(

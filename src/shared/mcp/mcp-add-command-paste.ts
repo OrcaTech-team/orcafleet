@@ -248,7 +248,7 @@ function parseCodexAdd(tokens: readonly string[]): AgentMcpConfigEntry {
     } else if (flag === '--url') {
       url = value()
     } else if (flag === '--bearer-token-env-var') {
-      // The token comes from Codex's own environment, which Orca can't carry.
+      // The token comes from Codex's own environment, which OrcaFleet can't carry.
       throw new McpAddCommandError('unsupported')
     } else if (token.startsWith('-')) {
       throw new McpAddCommandError('invalid')

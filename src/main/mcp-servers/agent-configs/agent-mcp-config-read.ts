@@ -94,7 +94,7 @@ export function valueAtKeyPath(root: unknown, path: readonly string[]): unknown 
   return value
 }
 
-/** Every server in one file's text that Orca can carry; null when the file doesn't parse. */
+/** Every server in one file's text that OrcaFleet can carry; null when the file doesn't parse. */
 export function agentMcpConfigServersIn(
   location: AgentMcpConfigLocation,
   text: string,
@@ -206,7 +206,7 @@ export async function readAgentProjectMcpServerNames(
 
 /**
  * The servers one agent loads from its own config: its user files, and with `projectPath` that
- * repo's files too. Orca's own bridge entries are left out unless `withOrcaOwned`.
+ * repo's files too. OrcaFleet's own bridge entries are left out unless `withOrcaOwned`.
  */
 export async function readAgentMcpServers(
   agent: McpConfigAgent,

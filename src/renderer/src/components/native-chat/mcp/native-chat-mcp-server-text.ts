@@ -19,7 +19,7 @@ export const isTrayAtRest = (state: AgentSessionMcpPanelState): boolean =>
 export function mcpSourceLabel(source: string, t: Translate): string {
   switch (source) {
     case 'orca':
-      return 'Orca'
+      return 'OrcaFleet'
     case 'claudeai':
       return 'claude.ai'
     case 'project':
@@ -38,7 +38,7 @@ export function mcpSourceLabel(source: string, t: Translate): string {
 }
 
 /** The row's dot already says connected, so a connected server shows its tools. `hostName`: the
- *  chat's host, which a command of Orca's that won't start is missing from. */
+ *  chat's host, which a command of OrcaFleet's that won't start is missing from. */
 export function mcpServerStatusLine(
   server: AgentSessionMcpServer,
   t: Translate,

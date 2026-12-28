@@ -63,7 +63,7 @@ function isCompatibleAntigravityHostAcp(initialized: InitializeResponse): boolea
     Boolean(capabilities.sessionCapabilities?.resume) &&
     // Readiness is checked by listing sessions.
     Boolean(capabilities.sessionCapabilities?.list) &&
-    // A managed agent's identity rides the system prompt; without it Orca's own server runs.
+    // A managed agent's identity rides the system prompt; without it OrcaFleet's own server runs.
     antigravityTakesSystemPrompt(initialized)
   )
 }
@@ -100,7 +100,7 @@ export function isAntigravityHostAccountHome(home: AgentSessionAccountHome): boo
 }
 
 /** What `agy acp` answered: serving sessions, a compatible server asking to sign in, a binary
- *  that can't serve Orca's chats, or no answer (hung or crashed). */
+ *  that can't serve OrcaFleet's chats, or no answer (hung or crashed). */
 export type AntigravityHostAcpAnswer = 'ready' | 'signedOut' | 'incompatible' | 'unanswered'
 // Keyed by the binary's identity so an upgrade or reinstall is checked again.
 type HostCheck = {
