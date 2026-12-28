@@ -263,6 +263,18 @@ if (preflightReady) {
   state.osOpenedDocuments.capture(process.argv)
   registerMainProcessIpcHandlers()
   installMainProcessQuitHandlers()
+  // MIT requires the upstream notice to be visible in a shipped binary, not only in
+  // the repository, so the About panel carries it. The full text ships as LICENSE.
+  app.setAboutPanelOptions({
+    applicationName: 'OrcaFleet',
+    applicationVersion: app.getVersion(),
+    version: app.getVersion(),
+    copyright:
+      'MIT licensed. OrcaFleet is a fork of Orca, (c) 2026 Lovecast Inc. The full licence text is in LICENSE with the app.',
+    credits:
+      'Built on Orca (https://github.com/stablyai/orca), MIT licensed. OrcaFleet keeps the original copyright notice and licence text intact.'
+  })
+
   void app.whenReady().then(async () => {
     try {
       await wslHostsGateReady
