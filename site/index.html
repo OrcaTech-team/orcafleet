@@ -4,13 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>OrcaFleet — an IDE for a fleet of coding agents</title>
-    <meta name="description" content="OrcaFleet is an open-source IDE for parallel agent work. Every agent gets its own git worktree, terminal and branch." />
+    <meta name="description" content="OrcaFleet is an open-source IDE for parallel agent work. Every agent gets its own git worktree, terminal and branch. MIT licensed." />
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/icon-180.png" />
     <style>
       :root {
         --bg: #0f0f14;
         --panel: #15151c;
-        --line: rgba(255, 255, 255, 0.08);
+        --line: rgba(255, 255, 255, 0.09);
         --ink: #f7f8f8;
         --muted: #9aa1a9;
         --dim: #6f7680;
@@ -22,95 +22,69 @@
       }
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: var(--font);
-        font-size: 17px;
-        line-height: 1.55;
-        -webkit-font-smoothing: antialiased;
-      }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
       a { color: inherit; }
       .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 
-      .video { margin: 0; }
-      .video video {
-        width: 100%; display: block; border-radius: var(--radius);
-        border: 1px solid var(--line); background: #000;
-      }
-      .video figcaption { margin-top: 12px; color: var(--muted); font-size: 15px; }
-
-      header {
-        position: fixed; inset: 0 0 auto 0; z-index: 50;
-        background: color-mix(in srgb, var(--bg) 82%, transparent);
-        backdrop-filter: blur(12px);
-        border-bottom: 1px solid var(--line);
-      }
-      .nav { display: flex; align-items: center; gap: 28px; height: 64px; }
+      header { position: fixed; inset: 0 0 auto 0; z-index: 50; background: color-mix(in srgb, var(--bg) 84%, transparent); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+      .nav { display: flex; align-items: center; gap: 26px; height: 64px; }
       .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; letter-spacing: -0.01em; text-decoration: none; }
       .brand img { width: 26px; height: 26px; border-radius: 7px; }
-      .nav nav { display: flex; gap: 22px; }
-      .nav nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+      .nav nav { display: flex; gap: 20px; }
+      .nav nav a { color: var(--muted); text-decoration: none; font-size: 15px; transition: color .18s ease; }
       .nav nav a:hover { color: var(--ink); }
-      .nav .right { margin-left: auto; display: flex; align-items: center; gap: 14px; }
-      .ghost {
-        display: inline-flex; align-items: center; gap: 8px;
-        height: 36px; padding: 0 14px; border-radius: 9px;
-        border: 1px solid var(--line); background: transparent; color: var(--ink);
-        font-size: 14px; text-decoration: none;
-      }
-      .ghost:hover { background: rgba(255, 255, 255, 0.05); }
-      .solid {
-        display: inline-flex; align-items: center; gap: 8px;
-        height: 36px; padding: 0 14px; border-radius: 9px;
-        background: var(--ink); color: #0b0b0f; font-size: 14px; font-weight: 600; text-decoration: none;
-      }
-      .solid:hover { background: #fff; }
+      .nav .right { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+      .ghost, .solid { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px; border-radius: 9px; font-size: 14px; text-decoration: none; white-space: nowrap; transition: background .18s ease, transform .18s ease; }
+      .ghost { border: 1px solid var(--line); background: transparent; color: var(--ink); }
+      .ghost:hover { background: rgba(255, 255, 255, 0.06); }
+      .solid { background: var(--ink); color: #0b0b0f; font-weight: 600; }
+      .solid:hover { background: #fff; transform: translateY(-1px); }
 
-      .hero { padding: 152px 0 0; text-align: center; }
-      .eyebrow {
-        display: inline-block; font-size: 12px; letter-spacing: 0.14em;
-        text-transform: uppercase; color: var(--dim); margin-bottom: 26px;
-      }
-      h1 {
-        margin: 0 auto; max-width: 900px;
-        font-size: 72px; line-height: 1; letter-spacing: -0.03em; font-weight: 500;
-      }
+      .hero { padding: 148px 0 0; text-align: center; }
+      .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); margin-bottom: 26px; }
+      .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--sky); display: inline-block; }
+      h1 { margin: 0 auto; max-width: 920px; font-size: 72px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 500; }
       h1 .accent { color: var(--sky); }
-      .lead { margin: 26px auto 0; max-width: 640px; font-size: 20px; line-height: 1.5; color: var(--muted); }
-      .cta { margin-top: 34px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+      .lead { margin: 26px auto 0; max-width: 660px; font-size: 20px; line-height: 1.5; color: var(--muted); }
+      .cta { margin-top: 32px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
       .cta .solid, .cta .ghost { height: 44px; padding: 0 20px; font-size: 15px; border-radius: 10px; }
-      .under { margin-top: 16px; font-size: 13px; color: var(--dim); }
+      .under { margin-top: 14px; font-size: 13px; color: var(--dim); }
       .under a { color: var(--muted); }
-
-      .status {
-        margin: 44px auto 0; max-width: 660px; text-align: left;
-        border: 1px solid var(--line); border-radius: var(--radius);
-        background: var(--panel); padding: 18px 20px;
-        font-size: 14.5px; color: var(--muted);
-      }
+      .status { margin: 40px auto 0; max-width: 700px; text-align: left; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 18px 20px; font-size: 14.5px; color: var(--muted); }
       .status strong { color: var(--ink); font-weight: 600; }
 
-      .shot { margin: 56px auto 0; max-width: 1120px; padding: 0 24px; }
-      .shot .frame {
-        border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
-        background: #0b0b10; box-shadow: 0 40px 120px rgba(0, 0, 0, 0.55);
-      }
+      .shot { margin: 60px auto 0; max-width: 1160px; padding: 0 24px; }
+      .shot .frame { border-radius: 18px; overflow: hidden; }
       .shot img { display: block; width: 100%; height: auto; }
-      .shot figcaption { margin-top: 12px; font-size: 13px; color: var(--dim); text-align: center; }
+      .shot figcaption { margin-top: 14px; font-size: 13px; color: var(--dim); text-align: center; }
 
-      section { padding: 120px 0 0; }
-      h2 { margin: 0; font-size: 48px; line-height: 1.05; letter-spacing: -0.025em; font-weight: 500; }
-      .section-lead { margin: 18px 0 0; max-width: 620px; color: var(--muted); font-size: 18px; }
+      section { padding: 116px 0 0; }
+      h2 { margin: 0; font-size: 46px; line-height: 1.06; letter-spacing: -0.025em; font-weight: 500; }
+      .section-lead { margin: 16px 0 0; max-width: 640px; color: var(--muted); font-size: 18px; }
 
-      .cards { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-      .card {
-        border: 1px solid var(--line); border-radius: var(--radius);
-        background: var(--panel); padding: 22px;
-      }
-      .card h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; letter-spacing: -0.005em; }
+      .platforms { margin-top: 44px; border-top: 1px solid var(--line); }
+      .plat { display: grid; grid-template-columns: 210px 170px 1fr; gap: 20px; align-items: start; padding: 22px 0; border-bottom: 1px solid var(--line); }
+      .plat h3 { margin: 0; font-size: 17px; font-weight: 600; }
+      .plat p { margin: 0; color: var(--muted); font-size: 15px; }
+      .pill { display: inline-flex; align-items: center; gap: 7px; height: 26px; padding: 0 11px; border-radius: 999px; font-size: 12.5px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+      .pill.ok { color: #b7e6d0; border-color: rgba(46, 163, 208, 0.35); background: rgba(46, 163, 208, 0.1); }
+      .pill.wip { color: #e8d3a8; border-color: rgba(232, 211, 168, 0.28); background: rgba(232, 211, 168, 0.07); }
+
+      .video { margin: 52px 0 0; }
+      .video video { width: 100%; display: block; border-radius: var(--radius); border: 1px solid var(--line); background: #000; }
+      .video figcaption { margin-top: 12px; color: var(--muted); font-size: 15px; }
+
+      .cards { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 22px; transition: transform .2s ease, border-color .2s ease; }
+      .card:hover { transform: translateY(-2px); border-color: rgba(46, 163, 208, 0.32); }
+      .card h3 { margin: 0 0 8px; font-size: 15.5px; font-weight: 600; }
       .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+      .marquee { margin-top: 36px; overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .track { display: flex; gap: 10px; padding: 18px 0; width: max-content; animation: slide 44s linear infinite; }
+      .marquee:hover .track { animation-play-state: paused; }
+      .track span { display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 9px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); font-size: 14px; white-space: nowrap; }
+      @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
       .steps { margin-top: 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
       .step { display: grid; grid-template-columns: 28px 1fr; gap: 14px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
@@ -118,10 +92,7 @@
       .num { color: var(--sky); font-size: 13px; font-variant-numeric: tabular-nums; padding-top: 3px; }
       .step h3 { margin: 0 0 6px; font-size: 16px; font-weight: 600; }
       .step p { margin: 0; color: var(--muted); font-size: 14.5px; }
-      .term {
-        border: 1px solid var(--line); border-radius: var(--radius); background: #0b0b10;
-        padding: 18px; font-family: var(--mono); font-size: 13px; line-height: 1.8; color: #cfd6dd;
-      }
+      .term { border: 1px solid var(--line); border-radius: var(--radius); background: #0b0b10; padding: 18px; font-family: var(--mono); font-size: 13px; line-height: 1.8; color: #cfd6dd; overflow-x: auto; }
       .term .p { color: var(--sky); }
       .term .c { color: var(--dim); }
 
@@ -129,29 +100,34 @@
       .box { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 22px; }
       .box h3 { margin: 0 0 12px; font-size: 15px; font-weight: 600; }
       .box ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
-      .box li { margin: 6px 0; }
+      .box li { margin: 7px 0; }
 
-      footer { margin-top: 120px; border-top: 1px solid var(--line); padding: 40px 0 56px; }
+      footer { margin-top: 116px; border-top: 1px solid var(--line); padding: 40px 0 56px; }
       .foot { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--dim); }
       .foot .brand { font-size: 15px; color: var(--ink); }
       .foot a { color: var(--muted); text-decoration: none; }
       .foot a:hover { color: var(--ink); }
       .foot .spacer { margin-left: auto; }
 
+      .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+      .reveal.in { opacity: 1; transform: none; }
+
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
+        .reveal { opacity: 1; transform: none; transition: none; }
+        .track { animation: none; }
+        .card:hover { transform: none; }
       }
-
       @media (max-width: 900px) {
         .cards { grid-template-columns: 1fr; }
         .steps, .split { grid-template-columns: 1fr; }
+        .plat { grid-template-columns: 1fr; gap: 8px; }
         h1 { font-size: 46px; }
         h2 { font-size: 34px; }
         .nav nav { display: none; }
-        .hero { padding-top: 120px; }
-        section { padding-top: 88px; }
+        .hero { padding-top: 116px; }
+        section { padding-top: 84px; }
       }
-      .solid, .ghost { white-space: nowrap; }
       @media (max-width: 560px) {
         .nav .right .ghost { display: none; }
         .nav { gap: 14px; }
@@ -166,9 +142,9 @@
       <div class="wrap nav">
         <a class="brand" href="#top"><img src="./assets/icon-180.png" alt="" />OrcaFleet</a>
         <nav>
-          <a href="#demo">Demo</a>
-          <a href="#what">What it does</a>
-          <a href="#how">How it works</a>
+          <a href="#platforms">Platforms</a>
+          <a href="#features">Features</a>
+          <a href="#agents">Agents</a>
           <a href="#status">Status</a>
           <a href="#licence">Licence</a>
         </nav>
@@ -182,7 +158,7 @@
     <main id="top">
       <section class="hero">
         <div class="wrap">
-          <span class="eyebrow">Open source · MIT · Desktop and mobile</span>
+          <span class="eyebrow"><span class="dot"></span>Open source · MIT · Linux today</span>
           <h1>Run a <span class="accent">fleet</span> of coding agents, not one at a time.</h1>
           <p class="lead">
             OrcaFleet is an IDE for parallel agent work. Every agent gets its own git worktree, its own
@@ -194,37 +170,58 @@
           </div>
           <p class="under">Free and MIT licensed. <a href="#status">Read the status first</a></p>
           <div class="status">
-            <strong>Status, plainly:</strong> the desktop app builds from source today and runs. There are no
-            signed installers yet. macOS and Windows packaging needs code signing, so for now you build it
-            yourself. No account is needed and nothing in the app talks to our servers.
+            <strong>Status, plainly:</strong> the desktop app builds from source and runs on Linux today, which
+            is the build in the picture below. macOS and Windows have not been built or tested by us yet, and
+            there are no signed installers. The mobile companion is in the repository, not built. No account is
+            needed and nothing in the app talks to our servers.
           </div>
         </div>
       </section>
 
       <figure class="shot">
         <div class="frame">
-          <img src="./assets/app.png" alt="The OrcaFleet window: a sidebar of projects, a terminal running in a workspace, and a file panel" />
+          <img src="./assets/hero.png" alt="The OrcaFleet window on Linux: a sidebar of three git worktrees, two terminals running git commands, and a file panel" />
         </div>
-        <figcaption>The OrcaFleet desktop app, built from this repository, on a first run.</figcaption>
+        <figcaption>One project, three worktrees, two terminals. Built from this repository and recorded on Linux.</figcaption>
       </figure>
 
-      <section id="demo">
-        <div class="wrap">
-          <h2>See it running</h2>
-          <p class="section-lead">A real recording of the app in this repository: two worktrees side by side, each with its own terminal, running git commands.</p>
+      <section id="platforms">
+        <div class="wrap reveal">
+          <h2>Where it runs</h2>
+          <p class="section-lead">We would rather tell you what we have actually run than what we hope will work.</p>
+          <div class="platforms">
+            <div class="plat">
+              <h3>Linux</h3>
+              <span class="pill ok">Built and tested</span>
+              <p>The build in the picture and the recording below. x64, Electron, no signed installer.</p>
+            </div>
+            <div class="plat">
+              <h3>macOS</h3>
+              <span class="pill wip">Source only, untested</span>
+              <p>The code builds from source; we have not built or run it on a Mac, so there is no screenshot of it here.</p>
+            </div>
+            <div class="plat">
+              <h3>Windows</h3>
+              <span class="pill wip">Source only, untested</span>
+              <p>Same position as macOS. Packaging needs code signing, which we do not have.</p>
+            </div>
+            <div class="plat">
+              <h3>Mobile</h3>
+              <span class="pill wip">Not built</span>
+              <p>The companion app source ships in the repository. We have not built it, so it is not shown and not claimed.</p>
+            </div>
+          </div>
           <figure class="video">
-            <video controls muted loop playsinline preload="metadata" poster="./assets/app.png" src="./assets/orcafleet-demo.mp4"></video>
-            <figcaption>26 seconds, recorded on our build. No mockups.</figcaption>
+            <video controls muted loop playsinline preload="metadata" poster="./assets/hero.png" src="./assets/orcafleet-demo.mp4"></video>
+            <figcaption>26 seconds, recorded on our Linux build: two worktrees side by side, each running git commands in its own terminal.</figcaption>
           </figure>
         </div>
       </section>
 
-      <section id="what">
-        <div class="wrap">
+      <section id="features">
+        <div class="wrap reveal">
           <h2>What it does</h2>
-          <p class="section-lead">
-            One window, many agents. Each one is isolated enough to run at the same time as the others.
-          </p>
+          <p class="section-lead">One window, many agents. Each one is isolated enough to run beside the others.</p>
           <div class="cards">
             <div class="card">
               <h3>Worktrees, not tabs</h3>
@@ -232,18 +229,50 @@
             </div>
             <div class="card">
               <h3>Terminal and chat</h3>
-              <p>The same conversation is available as a chat view or in the terminal, whichever fits the task in front of you.</p>
+              <p>The same session is available as a chat view or as the raw command line, whichever fits the task in front of you.</p>
             </div>
             <div class="card">
               <h3>Bring your own agent</h3>
-              <p>Claude Code, Codex and other command-line agents run as they are. OrcaFleet does not need your keys on our servers.</p>
+              <p>OrcaFleet launches the agent CLI you already pay for. Your keys stay on your machine.</p>
+            </div>
+            <div class="card">
+              <h3>Review where it changed</h3>
+              <p>Read the diff inside the app, with the file tree beside the code and the terminal one tab away.</p>
+            </div>
+            <div class="card">
+              <h3>No account</h3>
+              <p>Nothing in the app talks to our servers. There is no sign-in, no cloud sync and no dashboard.</p>
+            </div>
+            <div class="card">
+              <h3>Open source, MIT</h3>
+              <p>Read every line before you run it. The licence and its original notice ship with the app.</p>
             </div>
           </div>
         </div>
       </section>
 
+      <section id="agents">
+        <div class="wrap reveal">
+          <h2>Your agent, your subscription</h2>
+          <p class="section-lead">
+            OrcaFleet does not resell model access. It launches the command-line agent you already have installed
+            and keeps each one in its own workspace.
+          </p>
+          <div class="marquee" aria-hidden="true">
+            <div class="track">
+              <span>Claude Code</span><span>Codex CLI</span><span>Grok Build</span><span>OpenCode</span><span>OpenCode 2</span><span>GitHub Copilot CLI</span><span>Cursor CLI</span><span>Kimi Code</span><span>Qwen Code</span><span>Goose CLI</span><span>Auggie</span><span>Kilo CLI</span><span>MiMo Code</span><span>Devin CLI</span><span>CodeBuddy Code</span><span>Antigravity CLI</span><span>DeepSeek Harness</span><span>Hermes Agent</span><span>OMP</span>
+              <span>Claude Code</span><span>Codex CLI</span><span>Grok Build</span><span>OpenCode</span><span>OpenCode 2</span><span>GitHub Copilot CLI</span><span>Cursor CLI</span><span>Kimi Code</span><span>Qwen Code</span><span>Goose CLI</span><span>Auggie</span><span>Kilo CLI</span><span>MiMo Code</span><span>Devin CLI</span><span>CodeBuddy Code</span><span>Antigravity CLI</span><span>DeepSeek Harness</span><span>Hermes Agent</span><span>OMP</span>
+            </div>
+          </div>
+          <p class="section-lead" style="margin-top:22px;font-size:15px">
+            These are the agent CLIs this build knows how to launch. You install the one you use and bring your own
+            login for it.
+          </p>
+        </div>
+      </section>
+
       <section id="how">
-        <div class="wrap">
+        <div class="wrap reveal">
           <h2>How it works</h2>
           <p class="section-lead">Clone it, build it, run it. That is the whole install today.</p>
           <div class="steps">
@@ -285,45 +314,32 @@
       </section>
 
       <section id="status">
-        <div class="wrap">
+        <div class="wrap reveal">
           <h2>Where it stands</h2>
           <p class="section-lead">Written plainly, because a project that pretends to be finished is not worth your time.</p>
           <div class="split">
             <div class="box">
               <h3>Working today</h3>
               <ul>
-                <li>The desktop app builds from source and runs on Linux, macOS and Windows.</li>
+                <li>The desktop app builds from source and runs on Linux.</li>
                 <li>Parallel agents in separate worktrees, with a terminal and a chat view.</li>
-                <li>CI builds every commit and publishes the built app as an artifact.</li>
+                <li>CI builds every commit on a clean Ubuntu runner and publishes the build as an artifact.</li>
               </ul>
             </div>
             <div class="box">
               <h3>Not ready yet</h3>
               <ul>
                 <li>No signed installers. macOS and Windows packaging needs code signing.</li>
-                <li>No update server of our own yet.</li>
-                <li>No hosted account: nothing in the app talks to our servers.</li>
-              </ul>
-            </div>
-            <div class="box">
-              <h3>Licence</h3>
-              <ul>
-                <li>MIT. The licence text and the original copyright notice stay intact, and both ship with the app.</li>
-                <li>The full text ships with the app and sits in the repository.</li>
-              </ul>
-            </div>
-            <div class="box">
-              <h3>Who it is for</h3>
-              <ul>
-                <li>People already running coding agents who want several at once without stepping on each other.</li>
-                <li>Anyone who would rather read the code than trust a vendor.</li>
+                <li>No update server of our own.</li>
+                <li>No hosted account, and no mobile build.</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
+
       <section id="licence">
-        <div class="wrap">
+        <div class="wrap reveal">
           <h2>Licence</h2>
           <p class="section-lead">MIT, with the notices that come with it.</p>
           <div class="split">
@@ -355,5 +371,12 @@
         <a href="https://orcatech.online">OrcaTech</a>
       </div>
     </footer>
+
+    <script>
+      const io = new IntersectionObserver((entries) => {
+        for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      }, { rootMargin: '0px 0px -12% 0px', threshold: 0.05 });
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+    </script>
   </body>
 </html>
