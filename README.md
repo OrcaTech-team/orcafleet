@@ -13,7 +13,7 @@
   <img alt="Build" src="https://github.com/OrcaTech-team/orcafleet/actions/workflows/build-linux.yml/badge.svg" />
 </p>
 
-![The OrcaFleet window on Linux: three git worktrees in the sidebar, two terminals running git commands side by side, and a file panel](docs/media/hero.png)
+![Two OrcaFleet windows on Linux: three git worktrees in the sidebar with a terminal running git worktree list, and a second agent in another worktree with its file panel](docs/media/hero-devices.png)
 
 [Watch the recording (MP4, 26 s)](docs/media/orcafleet-demo.mp4)
 

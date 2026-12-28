@@ -71,17 +71,18 @@
       .pill.wip { color: #e8d3a8; border-color: rgba(232, 211, 168, 0.28); background: rgba(232, 211, 168, 0.07); }
 
       .video { margin: 52px 0 0; }
-      .video video { width: 100%; display: block; border-radius: var(--radius); border: 1px solid var(--line); background: #000; }
+      .video img { width: 100%; display: block; border-radius: var(--radius); border: 1px solid var(--line); background: #000; }
+      .video a { color: var(--sky); }
       .video figcaption { margin-top: 12px; color: var(--muted); font-size: 15px; }
 
       .cards { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
       .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 22px; transition: transform .2s ease, border-color .2s ease; }
-      .card:hover { transform: translateY(-2px); border-color: rgba(46, 163, 208, 0.32); }
+      .card:hover { border-color: rgba(46, 163, 208, 0.3); }
       .card h3 { margin: 0 0 8px; font-size: 15.5px; font-weight: 600; }
       .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
 
       .marquee { margin-top: 36px; overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-      .track { display: flex; gap: 10px; padding: 18px 0; width: max-content; animation: slide 44s linear infinite; }
+      .track { display: flex; gap: 10px; padding: 18px 0; width: max-content; animation: slide 64s linear infinite; }
       .marquee:hover .track { animation-play-state: paused; }
       .track span { display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 9px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); font-size: 14px; white-space: nowrap; }
       @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
@@ -109,7 +110,17 @@
       .foot a:hover { color: var(--ink); }
       .foot .spacer { margin-left: auto; }
 
-      .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+      .reveal { opacity: 0; transform: translateY(10px); transition: opacity .8s cubic-bezier(.22,.61,.36,1), transform .8s cubic-bezier(.22,.61,.36,1); }
+      .reveal.in .card, .reveal.in .plat { animation: rise .8s cubic-bezier(.22,.61,.36,1) both; }
+      .reveal.in .card:nth-child(2) { animation-delay: .06s; }
+      .reveal.in .card:nth-child(3) { animation-delay: .12s; }
+      .reveal.in .card:nth-child(4) { animation-delay: .18s; }
+      .reveal.in .card:nth-child(5) { animation-delay: .24s; }
+      .reveal.in .card:nth-child(6) { animation-delay: .3s; }
+      .reveal.in .plat:nth-child(2) { animation-delay: .05s; }
+      .reveal.in .plat:nth-child(3) { animation-delay: .1s; }
+      .reveal.in .plat:nth-child(4) { animation-delay: .15s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
       .reveal.in { opacity: 1; transform: none; }
 
       @media (prefers-reduced-motion: reduce) {
@@ -117,6 +128,7 @@
         .reveal { opacity: 1; transform: none; transition: none; }
         .track { animation: none; }
         .card:hover { transform: none; }
+        .reveal.in .card, .reveal.in .plat { animation: none; }
       }
       @media (max-width: 900px) {
         .cards { grid-template-columns: 1fr; }
@@ -180,9 +192,9 @@
 
       <figure class="shot">
         <div class="frame">
-          <img src="./assets/hero.png" alt="The OrcaFleet window on Linux: a sidebar of three git worktrees, two terminals running git commands, and a file panel" />
+          <img src="./assets/hero-devices.png" alt="Two OrcaFleet windows on Linux: on the left, three git worktrees in the sidebar and a terminal running git worktree list; on the right, a second agent in another worktree and its file panel" />
         </div>
-        <figcaption>One project, three worktrees, two terminals. Built from this repository and recorded on Linux.</figcaption>
+        <figcaption>One project, three worktrees, two agents working side by side. Built from this repository, recorded on Linux.</figcaption>
       </figure>
 
       <section id="platforms">
@@ -212,8 +224,8 @@
             </div>
           </div>
           <figure class="video">
-            <video controls muted loop playsinline preload="metadata" poster="./assets/poster.jpg" src="./assets/orcafleet-demo.mp4" autoplay></video>
-            <figcaption>26 seconds, recorded on our Linux build: two worktrees side by side, each running git commands in its own terminal.</figcaption>
+            <img src="./assets/linux-demo.gif" alt="A recording of the OrcaFleet window on Linux: two worktrees open side by side, each with its own terminal running git commands" />
+            <figcaption>12 seconds of the Linux build: two worktrees side by side, each with its own terminal. <a href="./assets/orcafleet-demo.mp4">Watch the full recording (MP4, 26 s)</a>.</figcaption>
           </figure>
         </div>
       </section>
