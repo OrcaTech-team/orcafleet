@@ -34,6 +34,13 @@
       a { color: inherit; }
       .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 
+      .video { margin: 0; }
+      .video video {
+        width: 100%; display: block; border-radius: var(--radius);
+        border: 1px solid var(--line); background: #000;
+      }
+      .video figcaption { margin-top: 12px; color: var(--muted); font-size: 15px; }
+
       header {
         position: fixed; inset: 0 0 auto 0; z-index: 50;
         background: color-mix(in srgb, var(--bg) 82%, transparent);
@@ -159,9 +166,11 @@
       <div class="wrap nav">
         <a class="brand" href="#top"><img src="./assets/icon-180.png" alt="" />OrcaFleet</a>
         <nav>
+          <a href="#demo">Demo</a>
           <a href="#what">What it does</a>
           <a href="#how">How it works</a>
           <a href="#status">Status</a>
+          <a href="#licence">Licence</a>
         </nav>
         <div class="right">
           <a class="ghost" href="https://github.com/OrcaTech-team/orcafleet">Source</a>
@@ -198,6 +207,17 @@
         </div>
         <figcaption>The OrcaFleet desktop app, built from this repository, on a first run.</figcaption>
       </figure>
+
+      <section id="demo">
+        <div class="wrap">
+          <h2>See it running</h2>
+          <p class="section-lead">A real recording of the app in this repository: one workspace, a terminal, and git commands run inside it.</p>
+          <figure class="video">
+            <video controls muted loop playsinline preload="metadata" poster="./assets/app.png" src="./assets/orcafleet-demo.mp4"></video>
+            <figcaption>34 seconds, recorded on our build. No mockups.</figcaption>
+          </figure>
+        </div>
+      </section>
 
       <section id="what">
         <div class="wrap">
@@ -297,6 +317,28 @@
               <ul>
                 <li>People already running coding agents who want several at once without stepping on each other.</li>
                 <li>Anyone who would rather read the code than trust a vendor.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="licence">
+        <div class="wrap">
+          <h2>Licence</h2>
+          <p class="section-lead">MIT, with the notices that come with it.</p>
+          <div class="split">
+            <div class="box">
+              <h3>What you can do</h3>
+              <ul>
+                <li>Use, copy, modify and redistribute it, including commercially.</li>
+                <li>Ship it inside your own product, as long as the copyright notice and the permission notice travel with it.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>What stays</h3>
+              <ul>
+                <li>The full MIT text and the original copyright notice are in the LICENSE file in the repository.</li>
+                <li>The same notice appears in the app's About and licences screen, so a binary you ship carries it too.</li>
               </ul>
             </div>
           </div>

@@ -17,7 +17,7 @@
 
 ![A short screen recording: a workspace terminal in OrcaFleet running git commands](docs/media/orcafleet-demo.gif)
 
-[Watch the recording (MP4, 34 s)](docs/media/orcafleet-demo.mp4)
+[Watch the recording (MP4, 26 s)](docs/media/orcafleet-demo.mp4)
 
 ## What it is
 
